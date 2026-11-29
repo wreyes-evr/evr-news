@@ -1656,6 +1656,18 @@
    "tier": "lab",
    "title": "Singapore Airlines elevates travel & work with OpenAI technology"
   },
+  "4e437091f9248b59": {
+   "first_seen": "2026-11-29",
+   "impact": 1,
+   "link": "https://www.hepi.ac.uk/2026/11/29/who-should-decide-what-ai-does-in-the-lecture-hall/",
+   "posted": false,
+   "published": "2026-11-29",
+   "relevance": 3,
+   "snippet": "This blog was kindly authored by Mike Bond, co-founder of Bond & Coyne; and Baba Sheba, Professor of Digital Education and Transformation and Director of Digital Transformation at City St George’s, University of London. Few in the higher education sector need persuading that artificial intelligence (AI) is here to stay. The question that is still […] The post WEEKEND READING: Who should decide what AI does in the lecture hall? appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "WEEKEND READING: Who should decide what AI does in the lecture hall?"
+  },
   "4f03cbdf1834a781": {
    "first_seen": "2026-11-25",
    "impact": 1,
@@ -1859,6 +1871,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "Strengthening NATO and allied cyber defenses with AI"
+  },
+  "5a16320fac23c20a": {
+   "first_seen": "2026-11-29",
+   "impact": 0,
+   "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-28",
+   "relevance": 0,
+   "snippet": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny"
   },
   "5adb739a3a57c927": {
    "first_seen": "2026-11-19",
@@ -2220,6 +2244,18 @@
    "tier": "official",
    "title": "Form: Adult skills fund (ASF) performance management requests"
   },
+  "6c210d66c78ebe6f": {
+   "first_seen": "2026-11-29",
+   "impact": 3,
+   "link": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+   "posted": false,
+   "published": "2026-11-29",
+   "relevance": 2,
+   "snippet": "Modernised curriculum to help young people navigate a fast-changing, technological world, with digital, media and financial literacy embedded throughout and new, compulsory citizenship from primary school.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern world"
+  },
   "6cab9c8cd38347e3": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -2327,6 +2363,18 @@
    "source": "Hechinger Report",
    "tier": "news",
    "title": "After a deadly wildfire, this school district wasn’t sure if families would return. Eight years later, it’s seeing an influx of students"
+  },
+  "73d897904c94c3cf": {
+   "first_seen": "2026-11-29",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-29",
+   "relevance": 1,
+   "snippet": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'"
   },
   "744b172262bfdaa3": {
    "first_seen": "2026-11-19",
@@ -2880,6 +2928,18 @@
    "tier": "lab",
    "title": "JioStar’s chief architect on AI discovery at 500M-user scale"
   },
+  "8dc74e55187c0984": {
+   "first_seen": "2026-11-29",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-29",
+   "relevance": 2,
+   "snippet": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Pupils to learn financial literacy and how to spot misinformation"
+  },
   "8e096ada862e11a7": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -2987,6 +3047,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Transparency data: DfE monthly workforce management information: 2026 to 2027"
+  },
+  "91a8536033d40be1": {
+   "first_seen": "2026-11-29",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/podcast-eu-fees-peak-he",
+   "posted": false,
+   "published": "2026-11-29",
+   "relevance": 0,
+   "snippet": "This week on the podcast we discuss the UK and EU’s agreement to strike a deal on tuition fees for each other’s students",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Podcast: EU fees, peak HE"
   },
   "91b1f786ee50b98f": {
    "first_seen": "2026-11-19",
@@ -5571,5 +5643,5 @@
  },
  "last_alert_date": "",
  "last_digest_date": "2026-11-27",
- "last_run_date": "2026-11-28"
+ "last_run_date": "2026-11-29"
 }
