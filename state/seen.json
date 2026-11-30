@@ -408,6 +408,18 @@
    "tier": "lab",
    "title": "Experience the art and legacy of Dr. Esther Mahlangu"
   },
+  "1510824951546b1b": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/letter-to-ofqual-gcse-reform",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "The Secretary of State’s letter to Ofqual outlining policy steers for the upcoming reforms to GCSEs.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Correspondence: Letter to Ofqual: GCSE reform"
+  },
   "170f64f1dca31270": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -780,6 +792,18 @@
    "tier": "official",
    "title": "Guidance: Work experience placements for under 16s: DBS checks and regulated activity"
   },
+  "29723b36cef5a603": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://hechingerreport.org/opinion-let-go-of-the-idea-that-four-year-degree-is-the-only-legitimate-destination-after-high-school/",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "The college-for-all era was rooted in something generous: the belief that every student deserves a shot at opportunity. But today, students are finding opportunities through other workforce pathways at growing rates. The post OPINION: We need to let go of the idea that the four-year degree is the only legitimate destination after high school appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "OPINION: We need to let go of the idea that the four-year degree is the only legitimate destination after high school"
+  },
   "29d974ab0f1dc03c": {
    "first_seen": "2026-11-20",
    "impact": 1,
@@ -876,6 +900,18 @@
    "tier": "news",
    "title": "Compliance is the least disabled students are owed"
   },
+  "2da50ea95ab8cf05": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/collaboration-starts-with-data",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Planning a collaboration is complicated, but DK has tabulated sector data to help you start to think about it",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Collaboration starts with data"
+  },
   "2db48ccc016cbd8b": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -899,6 +935,18 @@
    "source": "Ofqual",
    "tier": "official",
    "title": "Transparency data: Ofqual's statistics: policies and procedures"
+  },
+  "2eaa263365e2414d": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/videos/c6y0xk9vzv22o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "The government has announced an overhaul of what is taught in England's schools and how it's assessed, the BBC's senior education reporter tells us why these changes are being made.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Why is England's curriculum changing?"
   },
   "2ee42d7ff182f781": {
    "first_seen": "2026-11-19",
@@ -1360,7 +1408,7 @@
    "first_seen": "2026-11-28",
    "impact": 3,
    "link": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
-   "posted": false,
+   "posted": true,
    "published": "2026-11-28",
    "relevance": 2,
    "snippet": "Dedicated time for reading for pleasure embedded across primary and secondary to capture a love of reading, with new statutory reading check in year 8",
@@ -1403,6 +1451,18 @@
    "source": "Anthropic",
    "tier": "lab",
    "title": "Anthropic commits $10 million to Canadian AI research \\ Anthropic"
+  },
+  "42e75c4eeacc3a39": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "People must remain in control of the future"
   },
   "439b7137e2d90e4b": {
    "first_seen": "2026-11-26",
@@ -1668,6 +1728,18 @@
    "tier": "news",
    "title": "WEEKEND READING: Who should decide what AI does in the lecture hall?"
   },
+  "4e9b22e8623b3b85": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://education.ec.europa.eu/study-in-europe/programmes-and-fields/programmes-by-theme/chemistry-and-chemical-sciences",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Study chemistry and chemical sciences drennja Mon, 11/30/2026 - 10:48 Interested in the science behind new materials, medicines, and sustainable technologies? Erasmus Mundus chemistry programmes combine laboratory and computational training with international mobility, preparing you for research and industry. On this page EACH - Excellence in Analytical Chemistry TCCM - Theoretical Chemistry and Computational Modelling SuCat - Sustainable Catalysis SERP SERP+ - Surface, Electro, Radiation, and Photo-Chemistry ChEMoinformatics+ - European Joint Master in Chemoinformatics Why choose Erasmus Mund",
+   "source": "European Commission (Education)",
+   "tier": "official",
+   "title": "Study chemistry and chemical sciences"
+  },
   "4f03cbdf1834a781": {
    "first_seen": "2026-11-25",
    "impact": 1,
@@ -1727,6 +1799,18 @@
    "source": "Google DeepMind",
    "tier": "lab",
    "title": "Genie 4 is now available"
+  },
+  "51451c07d71a0f91": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/consultations/changes-to-gcses-from-2029",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "A consultation on reforms to GCSEs, for first teaching from September 2029.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Changes to GCSEs from 2029"
   },
   "517409d40904721f": {
    "first_seen": "2026-11-19",
@@ -1811,6 +1895,42 @@
    "source": "Hechinger Report",
    "tier": "news",
    "title": "Fewer students, more teachers: Districts balk at cutting staff even as enrollment falls"
+  },
+  "56788b5447cee4e1": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/technical-awards-and-sustained-post-16-participation",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Matched analysis of post-16 destinations for pupils entering technical awards at key stage 4, covering education, apprenticeships and employment a year later.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Research: Technical awards and sustained post-16 participation"
+  },
+  "56ed04547c658dca": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://openai.com/business/customer-stories/netomi-2026",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Netomi unlocks the agentic web for the enterprise"
+  },
+  "56f5e336e131c297": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://educationhub.blog.gov.uk/2026/11/national-curriculum-changes-what-they-mean-for-your-child/",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "The national curriculum is changing from September 2028. Find out what it means for your child and how to have your say. Why are we updating it? We want every child to leave school confident and equipped for their future, …",
+   "source": "DfE Education Hub",
+   "tier": "official",
+   "title": "National curriculum changes: what they mean for your child"
   },
   "571bf06c3cf8a131": {
    "first_seen": "2026-11-20",
@@ -2064,6 +2184,18 @@
    "tier": "news",
    "title": "Counted but not consulted: do students recognise widening participation support as being for them?"
   },
+  "6199351ff8c0cac9": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/ckedq610gwv0o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Paul Givan was speaking at Stormont after it emerged Sunnylands Primary School in Carrickfergus shut due to worries about the building's structure.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "School's closure over safety issues a 'major incident', says education minister"
+  },
   "61dcf1169479ac82": {
    "first_seen": "2026-11-23",
    "impact": 1,
@@ -2208,6 +2340,18 @@
    "tier": "lab",
    "title": "Richpanel helps companies automate 50% of support in 30 days"
   },
+  "6844536f00c557a6": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Government and industry join forces to help young people into work following Milburn Review",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Tens of thousands of clean energy roles for British NEETs"
+  },
   "68f878ef7b7bf73c": {
    "first_seen": "2026-11-20",
    "impact": 2,
@@ -2248,7 +2392,7 @@
    "first_seen": "2026-11-29",
    "impact": 3,
    "link": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
-   "posted": false,
+   "posted": true,
    "published": "2026-11-29",
    "relevance": 2,
    "snippet": "Modernised curriculum to help young people navigate a fast-changing, technological world, with digital, media and financial literacy embedded throughout and new, compulsory citizenship from primary school.",
@@ -2279,6 +2423,30 @@
    "source": "DfE",
    "tier": "official",
    "title": "Research: National survey of children’s experiences of social care: scoping and feasibility"
+  },
+  "6da67bd6b28525af": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Young people leaving care will be guaranteed a fully funded job from day one of their Universal Credit claim, as part of the government’s plans to overhaul how we support young people to grow up and get into work.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Care leavers to be fast-tracked into work through guaranteed jobs scheme"
+  },
+  "6e62feb2064a3658": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Millions of extra meals for families as tens of thousands of tonnes of good surplus food will reach families and communities rather than going to waste, backed by a £10 million partnership between government and the National…",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals"
   },
   "6f37e6b6ad9dcf4d": {
    "first_seen": "2026-11-26",
@@ -2388,6 +2556,18 @@
    "tier": "news",
    "title": "Scotland is leading the way on values-based AI principles"
   },
+  "758161d112bc6d05": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/investigation-outcome-report-e-training-ltd",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "An investigation outcome report into E-Training Ltd.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Transparency data: Investigation outcome report: E-Training Ltd"
+  },
   "75db2b54984ecbf4": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -2496,6 +2676,18 @@
    "tier": "official",
    "title": "Correspondence: Notice to improve: Boston College"
   },
+  "7a4bf5c2bd123c84": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/curriculum-offer-adaptations-for-children-and-young-people-with-send-draft-guidance",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Draft guidance for education settings on adapting the curriculum offer for children and young people with SEND.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Curriculum offer adaptations for children and young people with SEND: draft guidance"
+  },
   "7a6462e387eb267a": {
    "first_seen": "2026-11-25",
    "impact": 0,
@@ -2519,6 +2711,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Home Secretary's speech to NPCC/APCC Summit 2026"
+  },
+  "7a95c898986ae7cf": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/ofsted-spending-over-25000-in-2026",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Ofsted spending over £25,000 in 2026.",
+   "source": "Ofsted",
+   "tier": "official",
+   "title": "Transparency data: Ofsted spending over £25,000 in 2026"
   },
   "7b9399f73752b59b": {
    "first_seen": "2026-11-24",
@@ -2556,6 +2760,30 @@
    "tier": "news",
    "title": "Preschool math blasts off in Mississippi"
   },
+  "7c21f25c248572c3": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/speeches/improving-accountability-in-nhs-to-win-public-trust",
+   "posted": false,
+   "published": "2026-11-26",
+   "relevance": 0,
+   "snippet": "The Minister of State for Health spoke about turning ambition into action at the NHS Alliance autumn conference.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Improving accountability in NHS to win public trust"
+  },
+  "7da03108db44b2ad": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/new-500-million-investment-partnership-to-scale-british-defence-innovators-and-back-around-5000-jobs",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Partnership between MOD and Bridgepoint Group to help scale innovative British companies and drive growth.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "New £500 million investment partnership to scale British defence innovators and back around 5,000 jobs"
+  },
   "7da1b2b4758f6148": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -2591,6 +2819,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Accredited official statistics: 16 to 18 schools and college performance data in England: 2025 to 2026 (revised, retention data update)"
+  },
+  "7e913486720d4eb8": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/tougher-crossbow-controls-to-protect-lives",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Sales of crossbows and broadhead arrows to be banned to keep the public safe. Existing crossbow owners will need a licence and will face police checks.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Tougher crossbow controls to protect lives"
   },
   "7ed9e371ebd61f7f": {
    "first_seen": "2026-11-22",
@@ -2664,6 +2904,18 @@
    "tier": "lab",
    "title": "ChatGPT Plus for veterans and servicemembers"
   },
+  "80d0b46e6ef60301": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "The education secretary says the curriculum overhaul is the \"biggest transformation in a generation\".",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "New curriculum will prepare 'children for the future', minister tells MPs"
+  },
   "8267076ccba88e9a": {
    "first_seen": "2026-11-26",
    "impact": 0,
@@ -2699,6 +2951,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Guidance: Lifelong learning entitlement modular funding: expression of interest"
+  },
+  "8492496545938b6e": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/news/ofqual-launches-consultation-on-proposals-for-assessing-reformed-gcses",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "A new consultation seeks views on proposals to make changes to GCSEs to be taught from September 2029.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Ofqual launches consultation on proposals for assessing reformed GCSEs"
   },
   "8508423097450e64": {
    "first_seen": "2026-11-19",
@@ -2736,6 +3000,18 @@
    "tier": "official",
    "title": "Transparency data: Teachers’ pension scheme payments: 2026 to 2027"
   },
+  "85bcdb4dcd978f7c": {
+   "first_seen": "2026-11-30",
+   "impact": 3,
+   "link": "https://www.gov.uk/government/news/curriculum-overhaul-matched-by-testing-shake-up-to-help-every-child-succeed",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "Government sets out reforms throughout primary and secondary school, ensuring testing keeps pace with the once-in-a-generation curriculum overhaul, helps children master foundational knowledge and provides strong pathways for young people.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Curriculum overhaul matched by testing shake-up to help every child succeed"
+  },
   "863a782bb5ea3a8e": {
    "first_seen": "2026-11-23",
    "impact": 1,
@@ -2747,6 +3023,30 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "YJB responds to the Children’s Commissioner’s plan to transform education in YOIs report"
+  },
+  "869d7f28d3a2e58b": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/consultations/16-to-19-level-1-english-and-maths-qualifications",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "We would like your views on the design and delivery of proposed 16 to 19 English and maths level 1 qualifications.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "16 to 19 level 1 English and maths qualifications"
+  },
+  "86ab31e81504b23a": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "District leaders lean on social media and push notifications to reach families. A new study finds parents want something else.",
+   "source": "EdSurge",
+   "tier": "news",
+   "title": "Schools Think They Do a Good Job Communicating With Families. Parents Disagree."
   },
   "87253efedaff810e": {
    "first_seen": "2026-11-19",
@@ -3023,6 +3323,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Join the risk protection arrangement (RPA) for schools"
+  },
+  "90fbf74587a64b6d": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://hechingerreport.org/as-some-colleges-strain-for-students-others-with-hot-majors-are-bursting-at-the-seams/",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "CASTINE, Maine — The wooden sailing yacht Wizard, a 1930 Herreshoff just back from winning its division in the world’s biggest wooden boat regatta, glides under blue skies through the wide mouth of the Penobscot River and past historic colonial homes that crowd the shore like spectators. The crew members’ self-assured expressions may reflect the […] The post As some colleges strain for students, others with hot majors are bursting at the seams appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "As some colleges strain for students, others with hot majors are bursting at the seams"
   },
   "9123b0ed51446124": {
    "first_seen": "2026-11-19",
@@ -3384,6 +3696,30 @@
    "tier": "official",
    "title": "Official Statistics: Teacher development: inspections and outcomes as at 31 August 2026"
   },
+  "9e5d867771cbe71d": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/national-standards-and-statutory-guidance-for-fostering-services-in-england",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Revised national standards and statutory guidance for the provision of foster care in England, coming into effect from 27 April 2027.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: National standards and statutory guidance for fostering services in England"
+  },
+  "9e81e10b550a2c1a": {
+   "first_seen": "2026-11-30",
+   "impact": 3,
+   "link": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "Seeking views on the new national curriculum, first phase of GCSE content, digital national curriculum prototype, Progress 8 and the draft religious education curriculum.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Education for all: a national curriculum with ambition for every child"
+  },
   "9e98562acc02f675": {
    "first_seen": "2026-11-20",
    "impact": 0,
@@ -3540,6 +3876,18 @@
    "tier": "lab",
    "title": "Expanding the Cyber Verification Program \\ Anthropic"
   },
+  "a274e6da5ec699f2": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA). These mechanisms are essential to ensuring users can effectively exercise their rights online, especially their freedom of expression. They also help to limit users' exposure to illegal",
+   "source": "EC Digital Strategy",
+   "tier": "official",
+   "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation"
+  },
   "a2fb00344062975f": {
    "first_seen": "2026-11-20",
    "impact": 0,
@@ -3587,6 +3935,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Official Statistics: Further education outcomes: 2023 to 2024"
+  },
+  "a4ce732e04f78390": {
+   "first_seen": "2026-11-30",
+   "impact": 3,
+   "link": "https://www.gov.uk/government/news/education-secretary-sets-out-plans-to-give-new-life-and-prominence-to-creative-vocational-and-technical-subjects-as-part-of-tomorrows-curriculum-overh",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "Major reform to “Progress 8” measure on which schools are judged to give equal status to high-quality creative, technical and vocational subjects.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Education Secretary sets out plans to give new life and prominence to creative, vocational and technical subjects as part of tomorrow’s curriculum overhaul"
   },
   "a60eaf8b9306b66b": {
    "first_seen": "2026-11-28",
@@ -3744,6 +4104,18 @@
    "tier": "official",
    "title": "Man arrested for waste dumping at notorious Kidlington site"
   },
+  "ad954d841f275851": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/c6eq42jpr1jzo?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Scaffolding supporting the schools has already cost Cardiff council £2.1m.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "£11.4m repairs needed at city schools covered with scaffolding"
+  },
   "af54e79f3722669a": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -3791,6 +4163,18 @@
    "source": "European Commission (Education)",
    "tier": "official",
    "title": "Report: Community for educational innovation - Education for green and digital innovation"
+  },
+  "afe5f1e0f92648ff": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.hepi.ac.uk/2026/11/30/are-universities-ready-for-the-international-students-they-recruit/",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "This blog was kindly authored by Vincenzo Raimo, International Higher Education Consultant. At a recent HEPI/Pearson roundtable discussing English-language proficiency and international student readiness, I suggested that we might be asking an incomplete question. Rather than focusing exclusively on whether international students are ready for university, perhaps we should also be asking whether universities are […] The post Are universities ready for the international students they recruit? appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "Are universities ready for the international students they recruit?"
   },
   "b00f82b6db94c2e5": {
    "first_seen": "2026-11-20",
@@ -4152,6 +4536,18 @@
    "tier": "official",
    "title": "Research: Evaluation of 2021 national professional qualifications"
   },
+  "bf4a642c3daa6102": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/ofsted-prompt-payment-data",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Data on how long it takes Ofsted to pay invoices.",
+   "source": "Ofsted",
+   "tier": "official",
+   "title": "Transparency data: Ofsted prompt payment data"
+  },
   "bf934d29a1600520": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -4163,6 +4559,18 @@
    "source": "DSIT",
    "tier": "official",
    "title": "Research: UK software market analysis"
+  },
+  "bfa7431770a5086e": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/uk-commits-new-support-for-palestinian-refugees-as-winter-floods-hit-gaza",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "The UK has announced £5 million in new funding for UNRWA to support vital healthcare, food, shelter and education for Palestine refugees across the Middle East, including families in Gaza.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "UK commits new support for Palestinian refugees as winter floods hit Gaza"
   },
   "bfc21de28a2348ed": {
    "first_seen": "2026-11-25",
@@ -4199,6 +4607,18 @@
    "source": "Stanford SCALE",
    "tier": "research",
    "title": "AI Assistance Reduces Persistence and Hurts Independent Performance | SCALE Initiative"
+  },
+  "c14afb3728638d6d": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://hechingerreport.org/improving-kids-literacy-is-hard-georgia-bets-that-coaching-for-teachers-can-help/",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "VALDOSTA, Ga. — The 16 students in Katelyn Watson’s second-grade classroom were slogging through one of the maddening features of the English language: words that use the same sounds but are spelled different ways — like how the same sound is spelled “tch” in match but “ch” in church. Watson dictated words for her students […] The post Improving kids’ literacy is hard. This state bets that coaching for teachers can help appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "Improving kids’ literacy is hard. This state bets that coaching for teachers can help"
   },
   "c175cb5acda98798": {
    "first_seen": "2026-11-19",
@@ -4308,6 +4728,18 @@
    "tier": "official",
    "title": "Guidance: Good practice for early years teachers and settings"
   },
+  "c7d2899ac5704672": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/investigation-outcome-report-twin-training-international-ltd",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "An investigation outcome report into Twin Training International Ltd.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Transparency data: Investigation outcome report: Twin Training International Ltd"
+  },
   "c7d3ecb006439a13": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -4320,6 +4752,18 @@
    "tier": "lab",
    "title": "Advancing chip design with OpenAI models"
   },
+  "c827145b2aa8e164": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/achieving-data-and-digital-excellence-in-childrens-social-care",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Recommendations for a centre of excellence to improve data, digital tools and workforce capability in children’s social care in England.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Independent report: Achieving data and digital excellence in children’s social care"
+  },
   "c9e8d5d6c0f1c160": {
    "first_seen": "2026-11-25",
    "impact": 1,
@@ -4331,6 +4775,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Resources to support data protection in schools"
+  },
+  "ca20af64d3d14611": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "The government is overhauling what is taught in England's schools and how it is assessed.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes"
   },
   "ca37abd71648ef41": {
    "first_seen": "2026-11-19",
@@ -4512,6 +4968,30 @@
    "tier": "lab",
    "title": "More ways to move care forward with ChatGPT for Healthcare"
   },
+  "d05d0bdb55fcb150": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/consultations/improving-help-and-child-protection-revised-framework",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "We’re seeking views on the statutory framework for help, support and protection of children.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Improving help and child protection: revised framework"
+  },
+  "d07edf1ab8eef7f3": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/consultations/16-to-19-performance-measures",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "We are seeking views on proposals to improve 16 to 19 performance measures.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "16 to 19 performance measures"
+  },
   "d0fb789465f47c5e": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -4655,6 +5135,18 @@
    "source": "Hechinger Report",
    "tier": "news",
    "title": "Job pipelines for Black and Latino students ‘dry up’ after attacks on DEI and affirmative action"
+  },
+  "d83c1232131b7ba9": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/consultations/key-stage-4-performance-measures-and-targeted-rise-extension",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "We are seeking views on proposals to improve key stage 4 academic performance measures and extend targeted RISE to low-attaining schools.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Key stage 4 performance measures and targeted RISE extension"
   },
   "d8439d85bdac796f": {
    "first_seen": "2026-11-26",
@@ -4848,6 +5340,18 @@
    "tier": "lab",
    "title": "Perplexity and Intelligence"
   },
+  "ded69f0b73f6fc10": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/news/new-curriculum-will-make-school-unmissable",
+   "posted": true,
+   "published": "2026-11-30",
+   "relevance": 2,
+   "snippet": "Expert-led reforms will raise standards and stretch every child, applying the science of learning across subjects to inspire a love of learning.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "New curriculum will make school unmissable"
+  },
   "e081a06f9a4777a1": {
    "first_seen": "2026-11-19",
    "impact": 2,
@@ -4943,6 +5447,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Transparency data: How the eligibility criteria were developed for the early years teacher recognition payment"
+  },
+  "e1c113cf7eac76ad": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots"
   },
   "e2544bc1aeb2953e": {
    "first_seen": "2026-11-24",
@@ -5063,6 +5579,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "The Silent Consensus"
+  },
+  "e6b8ef1aa20bf508": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/november-and-january-data-exchange-procedures",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Rules and regulations for awarding organisations that submit data about GCSE and Project qualifications.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Regulation: November and January data exchange procedures"
   },
   "e741c2cf851dcd60": {
    "first_seen": "2026-11-23",
@@ -5256,6 +5784,18 @@
    "tier": "official",
    "title": "Official Statistics: Access arrangements for GCSE, AS and A level: 2025 to 2026 academic year"
   },
+  "edc6d3799d6043c0": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "source": "Google AI",
+   "tier": "lab",
+   "title": "We're rolling out a new model training control for Search Services History."
+  },
   "ef31d079b6a66671": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -5303,6 +5843,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "How Revolut raises ambition without lowering the bar"
+  },
+  "f0d5292a6fd3b440": {
+   "first_seen": "2026-11-30",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/education-for-all-extending-excellence-to-vocational-and-technical-education-at-key-stage-4",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 1,
+   "snippet": "This policy paper sets out the government’s ambition to transform vocational education at key stage 4.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Policy paper: Education for all: extending excellence to vocational and technical education at key stage 4"
   },
   "f14a6f6dfd19f4ca": {
    "first_seen": "2026-11-25",
@@ -5520,6 +6072,18 @@
    "tier": "news",
    "title": "Students want hands-on training in the work of democracy. Colleges are answering"
   },
+  "fa944e363f0241b2": {
+   "first_seen": "2026-11-30",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/children-looked-after-return-2027-to-2028-guide",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "Guide for local authorities submitting the children looked after data return for the year 2027 to 2028.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Children looked after return 2027 to 2028: guide"
+  },
   "fb41f4456b611963": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -5567,6 +6131,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "CEOs from sensitive sectors receive briefings on Russia threats"
+  },
+  "fd2bf2942eef0c98": {
+   "first_seen": "2026-11-30",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/consultations/updating-foster-care-standards-and-guidance",
+   "posted": false,
+   "published": "2026-11-30",
+   "relevance": 0,
+   "snippet": "We are seeking views on the revised fostering standards and guidance.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Updating foster care standards and guidance"
   },
   "fee66cab79f5ce88": {
    "first_seen": "2026-11-19",
@@ -5642,6 +6218,6 @@
   }
  },
  "last_alert_date": "",
- "last_digest_date": "2026-11-27",
- "last_run_date": "2026-11-29"
+ "last_digest_date": "2026-11-30",
+ "last_run_date": "2026-11-30"
 }
