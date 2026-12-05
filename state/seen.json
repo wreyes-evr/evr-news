@@ -348,6 +348,18 @@
    "tier": "news",
    "title": "If Representation Matters, Then Authenticity Does Too"
   },
+  "0d43b824be6de2e3": {
+   "first_seen": "2026-12-05",
+   "impact": 0,
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ex1g7345o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-05",
+   "relevance": 0,
+   "snippet": "An incident with a stranger led Alicia McDonald to look into the risks that very young children face when it comes to contact with others.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Should you kiss a baby? How conflicting advice is leaving new parents anxious"
+  },
   "0d73a48f11844cf3": {
    "first_seen": "2026-11-24",
    "impact": 0,
@@ -743,6 +755,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "OpenAI and Cisco introduce Shirudo"
+  },
+  "1d4d1ebcba781e42": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/what-drives-students-use-ai-chatbots-technology-acceptance-conversational-ai",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "Conversational AI tools have been rapidly adopted by students and are becoming part of their learning routines. This widespread use comes amid ongoing concerns about the reliability of AI-generated responses and the appropriate role of AI in education. Drawing on the Technology Acceptance Model, we examine how students' perceptions of conversational AI, including its usefulness, ease of use, trustworthiness, enjoyment, and social influence, relate to their intentions to use these tools for learning.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "What Drives Students' Use Of AI Chatbots? Technology Acceptance In Conversational AI | SCALE Initiative"
   },
   "1db8d8b1a6daf9f1": {
    "first_seen": "2026-12-04",
@@ -1596,6 +1620,18 @@
    "tier": "lab",
    "title": "Claude for Life Sciences \\ Anthropic"
   },
+  "3c13d0c5d06b2b44": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/what-does-it-mean-use-ai-critically-unpacking-critical-ai-literacy-through-students-evaluation-ai-generated-content",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "Although critical AI literacy has emerged as an important educational goal, the construct remains conceptually broad and insufficiently specified for guiding students' day-to-day interactions with AI. This study examines how students critically evaluated AI-generated content. Drawing on an analysis of students' chatbot interactions and written reflections, we first identified seven stages of AI-supported academic task completion and five functional roles assumed by AI.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "What Does It Mean To Use AI Critically? Unpacking Critical AI Literacy Through Students' Evaluation Of AI-Generated Content | SCALE Initiative"
+  },
   "3c1a80a7da089d78": {
    "first_seen": "2026-12-03",
    "impact": 2,
@@ -1668,6 +1704,18 @@
    "tier": "official",
    "title": "Australia-United Kingdom Joint Communiqué on the 2nd Strategic Innovation Dialogue"
   },
+  "3dd01e0c4f86930c": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/tutorcasebench-case-grounded-benchmark-evaluating-llm-tutors-supporting-students-challenging-behaviors",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "LLMs are increasingly used as AI tutors, yet existing benchmarks overlook the challenging behaviors common among students with learning and behavioral difficulties. We introduce TutorCaseBench, a benchmark that grounds AI-tutor evaluation in qualitative case studies from pedagogy, educational psychology, and special education. Our pipeline converts documented student categories into case-specific scenarios, tutor-student dialogues, and rubrics grounded in source evidence.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "TutorCaseBench: A Case-Grounded Benchmark For Evaluating LLM Tutors In Supporting Students With Challenging Behaviors | SCALE Initiative"
+  },
   "3e1cfc9638f77ee6": {
    "first_seen": "2026-11-24",
    "impact": 1,
@@ -1679,6 +1727,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Accredited official statistics: Primary school performance data in England: 2026"
+  },
+  "3e4be9559589f98c": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/when-does-it-become-cheating-exploring-roles-self-efficacy-and-impostor-phenomenon-computing-students-perceptions-academic-dishonesty",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "Academic dishonesty is an urgent problem in computer science (CS) education, compounded by the rise of artificial intelligence (AI) and the prevalence of online learning in a post-COVID world. Self-efficacy and the impostor phenomenon are psychological constructs linked to academic dishonesty, yet little research has examined how they relate to how students perceive it. This study investigates the interplay between the impostor phenomenon, self-efficacy, and CS students' perceptions of academic integrity, in a context where online learning and AI agents have become commonplace.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "When Does It Become Cheating? Exploring The Roles Of Self-Efficacy And The Impostor Phenomenon In Computing Students' Perceptions Of Academic Dishonesty | SCALE Initiative"
   },
   "3e93b598bd8a0cb4": {
    "first_seen": "2026-11-19",
@@ -2196,6 +2256,18 @@
    "tier": "official",
    "title": "English law plan to power growth and investment across Britain"
   },
+  "4dcd99b9ef9ae98b": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/will-it-teach-intended-how-teachers-configure-educational-ai-chatbots",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "Teachers are increasingly using generative AI to support instruction, yet it remains unclear how pedagogical intentions are translated into chatbot configurations and reflected in chatbot behavior. We studied a teacher-facing chatbot authoring tool in professional development workshops with 27 middle school teachers, analyzing focus-group interviews alongside configuration and interaction logs. Teachers envisioned chatbots as instructional scaffolds that could provide differentiated support, extend access to assistance, and preserve student thinking within teacher-defined boundaries.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "Will It Teach As Intended? How Teachers Configure Educational AI Chatbots | SCALE Initiative"
+  },
   "4def8b252e1eba97": {
    "first_seen": "2026-12-04",
    "impact": 1,
@@ -2363,6 +2435,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Alan Milburn Appointed Chair of the new Youth Opportunities Unit"
+  },
+  "517a862e7db94e09": {
+   "first_seen": "2026-12-05",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/allergy-safety-in-schools",
+   "posted": false,
+   "published": "2026-12-04",
+   "relevance": 1,
+   "snippet": "Statutory guidance about the support that pupils with allergies must receive in schools.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Statutory guidance: Allergy safety in schools"
   },
   "5301945a0b54f0e1": {
    "first_seen": "2026-11-19",
@@ -3108,6 +3192,18 @@
    "tier": "official",
    "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern world"
   },
+  "6c7d117aaa8ba0fc": {
+   "first_seen": "2026-12-05",
+   "impact": 0,
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "posted": false,
+   "published": "2026-12-04",
+   "relevance": 0,
+   "snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Sierra completes 3 months of work in 2 days with Codex"
+  },
   "6cab9c8cd38347e3": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -3563,6 +3659,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Improving accountability in NHS to win public trust"
+  },
+  "7c53beee18d01037": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/unified-response-framework-questions-and-tutoring-dialogues",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 2,
+   "snippet": "Existing student models in educational applications largely focus on student responses to questions. However, as tutoring becomes more accessible at large scale, it is important to analyze dialogues between tutors and students, which may reveal fine-grained evidence on student knowledge. In this work, we propose a unified framework that models both student responses to questions and tutor-posed subtasks during dialogues on a shared item response theory (IRT) scale.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "A Unified Response Framework For Questions And Tutoring Dialogues | SCALE Initiative"
   },
   "7da03108db44b2ad": {
    "first_seen": "2026-11-30",
@@ -4044,6 +4152,18 @@
    "tier": "lab",
    "title": "Managing frontier AI risk: From training to deployment"
   },
+  "8c16c41c8f21087f": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-05",
+   "relevance": 1,
+   "snippet": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Meet the face behind a viral AI chatbot"
+  },
   "8c1d1a9d9f745822": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -4440,6 +4560,18 @@
    "tier": "official",
    "title": "Statutory guidance: Keeping children safe in education"
   },
+  "97cab90b78f95600": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/c39w97nz42kwo?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-05",
+   "relevance": 1,
+   "snippet": "Education authorities in NI are facing a schools maintenance backlog of approximately £800m.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Crumbling budgets and crumbling buildings: The state of NI schools"
+  },
   "97cfd3da6f67e6a2": {
    "first_seen": "2026-11-20",
    "impact": 2,
@@ -4487,6 +4619,18 @@
    "source": "Wonkhe",
    "tier": "news",
    "title": "Educational development should not simply transmit institutional expectations"
+  },
+  "9949227a897f45e6": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/voice-based-ai-feedback-higher-education-field-study-quality-and-actionability",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 2,
+   "snippet": "Student feedback is a critical input for continuous improvement in higher education, yet traditional end-of-semester written surveys suffer from low response rates, superficial answers, satisficing, and limited actionability. Voice-based conversational AI agents can conduct structured interviews at scale, asking open-ended questions and probing follow-ups, and may capture richer qualitative feedback than written instruments.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "Voice-Based AI Feedback In Higher Education: A Field Study On Quality And Actionability | SCALE Initiative"
   },
   "9986bc584e23cc02": {
    "first_seen": "2026-12-04",
@@ -4643,6 +4787,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Economic Crime Plan launched"
+  },
+  "9d20888656615720": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "posted": false,
+   "published": "2026-12-04",
+   "relevance": 1,
+   "snippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Expanding AI access for California’s public servants"
   },
   "9d742487769526d7": {
    "first_seen": "2026-11-20",
@@ -5759,6 +5915,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Statutory guidance: Children Act 1989: care planning, placement and case review"
+  },
+  "bdd8ad4bb030d8c0": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/using-evidence-centered-design-guide-prompt-engineering-measurement-illustration-automated-essay-scoring",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "Generative artificial intelligence (GenAI) models, particularly large language models (LLMs), are increasingly used in educational settings for tasks such as item generation, automated scoring, and feedback delivery. The quality of these outputs depends not only on the AI model but also on how users construct the prompts that guide model behaviors. Current prompt engineering practices are largely ad hoc, relying on trial and error rather than principled design.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "Using Evidence-Centered Design To Guide Prompt Engineering In Measurement: An Illustration With Automated Essay Scoring | SCALE Initiative"
   },
   "beef829f56efd6a2": {
    "first_seen": "2026-11-28",
@@ -7584,6 +7752,30 @@
    "tier": "lab",
    "title": "Can AI help scientists identify promising drug candidates?"
   },
+  "f5e38ad28ee19e6e": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/understanding-generative-ai-use-programming-moocs-role-course-context-and-learner-characteristics",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "The increasing availability of generative artificial intelligence (GenAI) tools, such as ChatGPT and code-completion assistants, raises questions about how learners integrate these tools into learning activities, particularly in MOOCs that attract diverse participant populations. This study examines the use of GenAI in two programming MOOCs taught in Estonian that differ in duration, workload, topic complexity, and assignment volume: About Programming (4 weeks, 26 expected hours, n = 187) and Introduction to Programming (8 weeks, 78 expected hours, n = 182).",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "Understanding Generative AI Use In Programming MOOCs: The Role Of Course Context And Learner Characteristics | SCALE Initiative"
+  },
+  "f615535e38402a28": {
+   "first_seen": "2026-12-05",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+   "posted": false,
+   "published": "2026-12-05",
+   "relevance": 0,
+   "snippet": "Blaise Metreweli, Chief of the Secret Intelligence Service, delivers speech at the 24th Doha Forum in Qatar.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026"
+  },
   "f62fabb2ed27cf45": {
    "first_seen": "2026-11-19",
    "impact": 2,
@@ -7788,6 +7980,18 @@
    "tier": "official",
    "title": "Guidance: Children looked after return 2027 to 2028: guide"
   },
+  "fab1a0b1718c7ab3": {
+   "first_seen": "2026-12-05",
+   "impact": 1,
+   "link": "https://scale.stanford.edu/ai/repository/verified-not-generated-expert-verified-ai-study-materials-and-distribution-learning-gains-university-course",
+   "posted": false,
+   "published": "2026-12-02",
+   "relevance": 3,
+   "snippet": "Experimental studies of generative AI in education mostly report average effects, yet field evidence shows that AI can narrow attainment gaps or widen them. We argue that the direction depends on the judgement burden, the expertise a learner must supply to screen AI output before learning from it, and that expert verification before release moves this burden from students to an accountable tutor.",
+   "source": "Stanford SCALE",
+   "tier": "research",
+   "title": "Verified, Not Generated: Expert-Verified AI Study Materials And The Distribution Of Learning Gains In A University Course | SCALE Initiative"
+  },
   "fb41f4456b611963": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -7847,6 +8051,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Updating foster care standards and guidance"
+  },
+  "fe88c1df8cb2a1ee": {
+   "first_seen": "2026-12-05",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-04",
+   "relevance": 1,
+   "snippet": "The bill would legally require all further education providers in England to teach RSE to under-18s.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Government backs proposed law extending compulsory sex education to 18"
   },
   "fee19fd67d3b0335": {
    "first_seen": "2026-12-03",
@@ -7959,5 +8175,5 @@
  },
  "last_alert_date": "",
  "last_digest_date": "2026-12-04",
- "last_run_date": "2026-12-04"
+ "last_run_date": "2026-12-05"
 }
