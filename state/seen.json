@@ -420,6 +420,18 @@
    "tier": "official",
    "title": "Official Statistics: State-funded schools inspections and outcomes as at 31 August 2026"
   },
+  "10422559154b743a": {
+   "first_seen": "2026-12-06",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
+   "posted": false,
+   "published": "2026-12-06",
+   "relevance": 0,
+   "snippet": "Thousands more young people will get opportunities to build skilled, well-paid careers in growing industries in their areas as the Business Secretary today ramps up the Government’s mission to reindustrialise Britain.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country"
+  },
   "12ae14eecf86f800": {
    "first_seen": "2026-11-20",
    "impact": 1,
@@ -1103,6 +1115,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Guidance: Children in need census 2027 to 2028: guide"
+  },
+  "2d0a654ea16db7c8": {
+   "first_seen": "2026-12-06",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/no-market-forces-are-not-strategic-planning",
+   "posted": false,
+   "published": "2026-12-06",
+   "relevance": 1,
+   "snippet": "Making no choice is a choice – and in ducking the ability to shape the future of the sector the government will end up with a worse version of the present. DK asks for action",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "No, market forces are not strategic planning"
   },
   "2d33b438ce1554c6": {
    "first_seen": "2026-11-21",
@@ -3816,6 +3840,18 @@
    "tier": "news",
    "title": "New curriculum will prepare 'children for the future', minister tells MPs"
   },
+  "819f28e69b8a52d5": {
+   "first_seen": "2026-12-06",
+   "impact": 1,
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "posted": false,
+   "published": "2026-12-05",
+   "relevance": 0,
+   "snippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+  },
   "8267076ccba88e9a": {
    "first_seen": "2026-11-26",
    "impact": 0,
@@ -5640,6 +5676,18 @@
    "tier": "official",
    "title": "Reducing the spread of illness this winter: Seven steps to healthier schools and higher school attendance"
   },
+  "b2a10def7eb85553": {
+   "first_seen": "2026-12-06",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-06",
+   "relevance": 1,
+   "snippet": "The government says oracy should be the foundation of every lesson in English schools.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "The battle to boost children's speaking skills in the age of screens"
+  },
   "b2b514e5ec61b994": {
    "first_seen": "2026-12-04",
    "impact": 1,
@@ -7296,6 +7344,18 @@
    "tier": "official",
    "title": "Official Statistics: Further education and skills inspections and outcomes as at 31 August 2026"
   },
+  "e60e38ec0b08d98a": {
+   "first_seen": "2026-12-06",
+   "impact": 1,
+   "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "posted": false,
+   "published": "2026-12-05",
+   "relevance": 0,
+   "snippet": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "source": "Anthropic",
+   "tier": "lab",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography \\ Anthropic"
+  },
   "e64a434792a52e36": {
    "first_seen": "2026-12-03",
    "impact": 1,
@@ -8175,5 +8235,5 @@
  },
  "last_alert_date": "",
  "last_digest_date": "2026-12-04",
- "last_run_date": "2026-12-05"
+ "last_run_date": "2026-12-06"
 }
