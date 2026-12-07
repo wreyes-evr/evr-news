@@ -216,6 +216,18 @@
    "tier": "news",
    "title": "The risks of letting AI mark assessments and give feedback"
   },
+  "07e1b0482b5c6b14": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/vocational-and-other-qualifications-quarterly-april-to-june-2027",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Number of certificates issued in England for regulated vocational and other qualifications",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Accredited official statistics: Vocational and other qualifications quarterly: April to June 2027"
+  },
   "082516d30c6806f4": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -312,6 +324,18 @@
    "tier": "lab",
    "title": "New Ask Maps features to help with holiday travel and prep"
   },
+  "0bda1a6276b9a39f": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/provisional-entries-for-gcse-as-and-a-level-summer-2027-exam-series",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Statistics on provisional entries made for GCSEs, AS and A Levels in England for the summer exam series.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Provisional entries for GCSE, AS and A Level: summer 2027 exam series"
+  },
   "0c0094bf4f5c2f77": {
    "first_seen": "2026-11-26",
    "impact": 0,
@@ -384,6 +408,18 @@
    "tier": "official",
    "title": "Regulating construction V Levels at subject level"
   },
+  "0e6c2ac64fd0b414": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/vocational-and-other-qualifications-quarterly-january-to-march-2027",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Number of certificates issued in England for regulated vocational and other qualifications",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Accredited official statistics: Vocational and other qualifications quarterly: January to March 2027"
+  },
   "0ee92d00ba8ab01c": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -443,6 +479,18 @@
    "source": "Ofqual",
    "tier": "official",
    "title": "Regulating enterprise and professional services V Levels at subject level"
+  },
+  "13b3ad448c7a286d": {
+   "first_seen": "2026-12-07",
+   "impact": 2,
+   "link": "https://wonkhe.com/blogs/a-new-approach-to-strategic-priority-grants",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "The Office for Students, spurred on by the government, is rethinking how it allocates money to the sector. David Kernohan has a read of the consultation documents",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "A new approach to strategic priority grants"
   },
   "140a8bd05a3326c5": {
    "first_seen": "2026-11-23",
@@ -684,6 +732,18 @@
    "tier": "news",
    "title": "Can Schools Prepare Students to Vote Without Telling Them What to Think?"
   },
+  "1abb127e4c1f2587": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/the-political-and-strategic-landscape-for-higher-education-collaboration",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Debbie McVitty and James Coe present a new framework for strategic collaboration design – and explain why the bar to system-wide collaboration remains high",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "The political and strategic landscape for higher education collaboration"
+  },
   "1ae7bc285c06c084": {
    "first_seen": "2026-12-03",
    "impact": 0,
@@ -804,6 +864,18 @@
    "tier": "official",
    "title": "Guidance: Reformed qualification accreditation updates"
   },
+  "1f0f81e05c994f4b": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/special-consideration-in-gcse-as-and-a-level-summer-2027-exam-series",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Statistics on adjustments made to the marks of students in England who have not been able to demonstrate attainment because of exceptional circumstances, for the summer exam series.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Special consideration in GCSE, AS and A Level: summer 2027 exam series"
+  },
   "1ff74ee2cb106637": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -815,6 +887,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "Cogent and OpenAI build cyber defense factories for enterprises"
+  },
+  "20076cd175688e61": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/malpractice-in-gcse-as-and-a-level-summer-2027-exam-series",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 2,
+   "snippet": "Statistics on cases of malpractice in England where a penalty was issued, for GCSEs, AS and A levels in the summer exam series.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Malpractice in GCSE, AS and A Level: summer 2027 exam series"
   },
   "201a0d01d31527d4": {
    "first_seen": "2026-12-03",
@@ -904,7 +988,7 @@
    "first_seen": "2026-12-03",
    "impact": 2,
    "link": "https://www.anthropic.com/news/claude-opus-4-6",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-02",
    "relevance": 2,
    "snippet": "We're upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model.",
@@ -935,6 +1019,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Upfront funding for mainstream schools: creating a ‘local SEND inclusion formula’"
+  },
+  "23df1d88750b69cd": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/get-childcare",
+   "posted": false,
+   "published": "2026-12-03",
+   "relevance": 0,
+   "snippet": "How to find childcare, get help paying for it and what to do if your circumstances change.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Get childcare: step by step"
   },
   "241f39be18f4bec4": {
    "first_seen": "2026-11-19",
@@ -1044,6 +1140,18 @@
    "tier": "official",
    "title": "Guidance: Work experience placements for under 16s: DBS checks and regulated activity"
   },
+  "293db9b2ac7c247e": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/appeals-for-gcse-as-a-level-and-project-qualifications-2025-to-2026-academic-year",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Statistics on the number of appeals against results in England for GCSEs, AS and A Levels and Project qualifications for the November 2025, January 2026 and June 2026 exam series.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Appeals for GCSE, AS, A Level and Project qualifications: 2025 to 2026 academic year"
+  },
   "29723b36cef5a603": {
    "first_seen": "2026-11-30",
    "impact": 1,
@@ -1091,6 +1199,18 @@
    "source": "Google AI",
    "tier": "lab",
    "title": "Walter Isaacson on curiosity and creativity in the AI age."
+  },
+  "2bcac20d3aec7acf": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://hechingerreport.org/proof-points-adhd-accommodations/",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Schools routinely offer extra time on tests, frequent breaks and other accommodations to children with attention deficit hyperactivity disorder, or ADHD. But do these adjustments actually help them succeed in school? A growing body of research says no. Some have been found ineffective; others have barely been tested. A few studies suggest that some accommodations […] The post Schools give extra time and frequent breaks to children with ADHD. More and more research casts doubt on whether accommodations work appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "Schools give extra time and frequent breaks to children with ADHD. More and more research casts doubt on whether accommodations work"
   },
   "2cb011ff4255b246": {
    "first_seen": "2026-11-19",
@@ -1236,6 +1356,18 @@
    "tier": "news",
    "title": "How a class on climate change leaves students feeling ‘energized’"
   },
+  "2ef9a0a24b28c638": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/new-jobs-plan-to-open-up-opportunities-in-the-creative-industries",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "The Creative Industries Jobs Plan will help more people into creative careers, build skills and improve job quality across the sector",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "New jobs plan to open up opportunities in the creative industries"
+  },
   "303ff831604fc083": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -1295,6 +1427,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "British Week 2026 celebrates UK-Cameroon partnership"
+  },
+  "318b2676f9cef7f9": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/vocational-and-other-qualifications-quarterly-october-to-december-2026",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Number of certificates issued in England for regulated vocational and other qualifications.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Accredited official statistics: Vocational and other qualifications quarterly: October to December 2026"
   },
   "31d0211125a88e71": {
    "first_seen": "2026-11-20",
@@ -1648,7 +1792,7 @@
    "first_seen": "2026-12-05",
    "impact": 1,
    "link": "https://scale.stanford.edu/ai/repository/what-does-it-mean-use-ai-critically-unpacking-critical-ai-literacy-through-students-evaluation-ai-generated-content",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-02",
    "relevance": 3,
    "snippet": "Although critical AI literacy has emerged as an important educational goal, the construct remains conceptually broad and insufficiently specified for guiding students' day-to-day interactions with AI. This study examines how students critically evaluated AI-generated content. Drawing on an analysis of students' chatbot interactions and written reflections, we first identified seven stages of AI-supported academic task completion and five functional roles assumed by AI.",
@@ -1732,13 +1876,25 @@
    "first_seen": "2026-12-05",
    "impact": 1,
    "link": "https://scale.stanford.edu/ai/repository/tutorcasebench-case-grounded-benchmark-evaluating-llm-tutors-supporting-students-challenging-behaviors",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-02",
    "relevance": 3,
    "snippet": "LLMs are increasingly used as AI tutors, yet existing benchmarks overlook the challenging behaviors common among students with learning and behavioral difficulties. We introduce TutorCaseBench, a benchmark that grounds AI-tutor evaluation in qualitative case studies from pedagogy, educational psychology, and special education. Our pipeline converts documented student categories into case-specific scenarios, tutor-student dialogues, and rubrics grounded in source evidence.",
    "source": "Stanford SCALE",
    "tier": "research",
    "title": "TutorCaseBench: A Case-Grounded Benchmark For Evaluating LLM Tutors In Supporting Students With Challenging Behaviors | SCALE Initiative"
+  },
+  "3e099beea289b1df": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/independent-schools-warning-notices",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Schools currently failing to meet the independent school standards.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Transparency data: Independent schools: warning notices and enforcement letters"
   },
   "3e1cfc9638f77ee6": {
    "first_seen": "2026-11-24",
@@ -1756,7 +1912,7 @@
    "first_seen": "2026-12-05",
    "impact": 1,
    "link": "https://scale.stanford.edu/ai/repository/when-does-it-become-cheating-exploring-roles-self-efficacy-and-impostor-phenomenon-computing-students-perceptions-academic-dishonesty",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-02",
    "relevance": 3,
    "snippet": "Academic dishonesty is an urgent problem in computer science (CS) education, compounded by the rise of artificial intelligence (AI) and the prevalence of online learning in a post-COVID world. Self-efficacy and the impostor phenomenon are psychological constructs linked to academic dishonesty, yet little research has examined how they relate to how students perceive it. This study investigates the interplay between the impostor phenomenon, self-efficacy, and CS students' perceptions of academic integrity, in a context where online learning and AI agents have become commonplace.",
@@ -1944,6 +2100,18 @@
    "tier": "lab",
    "title": "People must remain in control of the future"
   },
+  "439150cd7ffc4b04": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/provisional-november-2027-exam-entries-gcse-english-language-and-mathematics",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Statistics on provisional entries made for the November GCSE exam series in England.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Provisional November 2027 exam entries: GCSE English language and mathematics"
+  },
   "439b7137e2d90e4b": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -1991,6 +2159,18 @@
    "source": "Wonkhe",
    "tier": "news",
    "title": "Universities are still making co-production harder than it needs to be"
+  },
+  "44ac02b49f91a3bb": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/vocational-and-other-qualifications-quarterly-july-to-september-2027",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Number of certificates issued in England for regulated vocational and other qualifications",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Accredited official statistics: Vocational and other qualifications quarterly: July to September 2027"
   },
   "4512fe4a06ca8e05": {
    "first_seen": "2026-12-04",
@@ -2284,7 +2464,7 @@
    "first_seen": "2026-12-05",
    "impact": 1,
    "link": "https://scale.stanford.edu/ai/repository/will-it-teach-intended-how-teachers-configure-educational-ai-chatbots",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-02",
    "relevance": 3,
    "snippet": "Teachers are increasingly using generative AI to support instruction, yet it remains unclear how pedagogical intentions are translated into chatbot configurations and reflected in chatbot behavior. We studied a teacher-facing chatbot authoring tool in professional development workshops with 27 middle school teachers, analyzing focus-group interviews alongside configuration and interaction logs. Teachers envisioned chatbots as instructional scaffolds that could provide differentiated support, extend access to assistance, and preserve student thinking within teacher-defined boundaries.",
@@ -2675,6 +2855,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "Introducing OpenAI for Chile"
+  },
+  "5901cc16f6eb4418": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://hechingerreport.org/opinion-college-cost-of-living-estimates-confusing-colleges-must-do-better/",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Imagine two colleges in similar towns where living costs are comparable. One college tells students to budget roughly $20,000 a year for housing, food, transportation and other living costs, and the other says $15,000. Most students would reasonably conclude that the second school is cheaper, but maybe it just assumed its students could get by […] The post OPINION: College cost-of-living estimates can be confusing and unrealistic. Colleges must explain them better appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "OPINION: College cost-of-living estimates can be confusing and unrealistic. Colleges must explain them better"
   },
   "590cb0b9c5dd23f2": {
    "first_seen": "2026-11-19",
@@ -3348,6 +3540,18 @@
    "tier": "lab",
    "title": "How iFood scales coding agents across 15,000 repositories"
   },
+  "72bff4dfafd86a30": {
+   "first_seen": "2026-12-07",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/speeches/myanmar-must-now-take-responsibility-for-its-actions-and-implement-the-icjs-judgment-uk-statement-at-the-un-security-council",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Statement by The Rt Hon Baroness Winterton, Parliamentary Under-Secretary of State for Indo-Pacific and Small Island Developing States, at the UN Security Council meeting on Myanmar.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Myanmar must now take responsibility for its actions and implement the ICJ's judgment: UK statement at the UN Security Council"
+  },
   "73289e6d9bd054ec": {
    "first_seen": "2026-12-04",
    "impact": 1,
@@ -3395,6 +3599,18 @@
    "source": "BBC Education",
    "tier": "news",
    "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'"
+  },
+  "740a2f390fb66d20": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/perceptions-of-vocational-and-technical-qualifications-wave-8",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "The results of a survey of perceptions of vocational and technical qualifications in England. Conducted December 2026 to January 2027.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Perceptions of vocational and technical qualifications - wave 8"
   },
   "744b172262bfdaa3": {
    "first_seen": "2026-11-19",
@@ -3924,6 +4140,18 @@
    "tier": "official",
    "title": "Ofqual launches consultation on proposals for assessing reformed GCSEs"
   },
+  "84c676fec84ae494": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 2,
+   "snippet": "Abstract intersecting boxes",
+   "source": "Google AI",
+   "tier": "lab",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
+  },
   "8508423097450e64": {
    "first_seen": "2026-11-19",
    "impact": 3,
@@ -4416,6 +4644,18 @@
    "tier": "lab",
    "title": "LVMH’s Media Division announces strategic partnership with OpenAI"
   },
+  "92274e774ce2436b": {
+   "first_seen": "2026-12-07",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/board-appointments-to-the-national-lottery-community-fund",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "The Secretary of State for Digital, Culture, Media & Sport has appointed Dr Kenny Imafidon MBE and Louise Macdonald OBE and extended the terms of Dame Helen Stephenson CBE and Richard Collier-Keywood.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Board Appointments to The National Lottery Community Fund"
+  },
   "9254a08302a84739": {
    "first_seen": "2026-11-25",
    "impact": 1,
@@ -4584,6 +4824,18 @@
    "tier": "research",
    "title": "Civic Education In The Age Of Al: Should We Trust Al-Generated Lesson Plans? | SCALE Initiative"
   },
+  "95ce8773bd18d961": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/access-arrangements-for-gcse-as-and-a-level-2026-to-2027-academic-year",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Statistics on approved access arrangements and requests granted for modified papers, for GCSEs, AS and A Levels in England.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Access arrangements for GCSE, AS and A Level: 2026 to 2027 academic year"
+  },
   "971a8c808755c421": {
    "first_seen": "2026-11-19",
    "impact": 2,
@@ -4643,6 +4895,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Guidance: RISE support for inclusive mainstream education"
+  },
+  "98af2fa23d4fd34f": {
+   "first_seen": "2026-12-07",
+   "impact": 2,
+   "link": "https://wonkhe.com/blogs/student-loans-give-the-rich-a-no-claims-bonus-and-everyone-else-the-excess",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Student loans keep costing the state more than forecast – Jim Dickinson asks whether the Treasury, departments, devolved nations, or graduates should carry that risk",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Student loans give the rich a no-claims bonus and everyone else the excess"
   },
   "98f5ef3dde4725ce": {
    "first_seen": "2026-12-04",
@@ -5376,6 +5640,18 @@
    "tier": "official",
    "title": "Education Secretary champions UK education in China"
   },
+  "ab4f08ffdb44acf6": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/uk-and-china-agree-new-5-year-education-partnership",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Landmark 5-year framework will create a new structure for UK-China education cooperation across schools, skills, higher education and digital education",
+   "source": "DfE",
+   "tier": "official",
+   "title": "UK and China agree new 5-year education partnership"
+  },
   "aba37240cd917f26": {
    "first_seen": "2026-11-25",
    "impact": 1,
@@ -5772,6 +6048,18 @@
    "tier": "lab",
    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise"
   },
+  "b673f3dd21ed771a": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/5-year-education-cooperation-framework-between-the-uk-and-china",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "The UK and China have agreed an education cooperation framework, setting the direction for a collaborative education relationship for the next 5 years.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Policy paper: 5-year education cooperation framework between the UK and China"
+  },
   "b73105fe4ec5f060": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -5831,6 +6119,18 @@
    "source": "Ofsted",
    "tier": "official",
    "title": "Corporate report: Ofsted annual report 2025/26: education, children’s services and skills"
+  },
+  "ba68c8f672adcb4a": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/the-enrichment-framework-for-schools-and-colleges",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Non-statutory guidance to support schools and colleges to design and deliver a high-quality enrichment offer for all pupils and students.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: The enrichment framework for schools and colleges"
   },
   "ba82f4f418d25b39": {
    "first_seen": "2026-11-20",
@@ -6108,6 +6408,18 @@
    "tier": "news",
    "title": "Improving kids’ literacy is hard. This state bets that coaching for teachers can help"
   },
+  "c1581a61972daf9d": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/reviews-of-marking-and-moderation-for-gcse-as-and-a-level-summer-2027-exam-series",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Statistics on reviews of marking, reviews of moderation and administrative error reviews in the summer exam series, for GCSEs, AS and A levels in England.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Reviews of marking and moderation for GCSE, AS and A Level: summer 2027 exam series"
+  },
   "c175cb5acda98798": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -6335,6 +6647,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Accredited official statistics: Primary school performance data in England: 2027"
+  },
+  "ca9f6e1b7642a57d": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/cqp86498jj48o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Dr Marjorie Thomas hopes the new tests will help pupils get the support they need at the right time.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "New Welsh-language tests could help diagnose dyslexia earlier, says expert"
   },
   "caa768cf2f18ecae": {
    "first_seen": "2026-12-04",
@@ -7140,6 +7464,18 @@
    "tier": "official",
    "title": "\"Don’t turn a blind eye\": Kent communities urged to trust their instincts and report waste criminals"
   },
+  "e0dbfa928b07f29d": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/guidance/registering-childrens-homes-in-an-emergency",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Guide for local authorities and providers on when Ofsted will prioritise an application to register a children’s home.",
+   "source": "Ofsted",
+   "tier": "official",
+   "title": "Registering children’s homes: prioritising applications"
+  },
   "e0fb0b695f768941": {
    "first_seen": "2026-11-26",
    "impact": 0,
@@ -7332,6 +7668,18 @@
    "tier": "official",
    "title": "Study European politics and global affairs in Europe"
   },
+  "e58049d0f9fd9b3b": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/annual-qualifications-market-report-academic-year-2025-to-2026",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "Overview of the qualifications market in England and a single reference point about participants in the market.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Official Statistics: Annual qualifications market report: academic year 2025 to 2026"
+  },
   "e5cf4ac0d951c476": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -7416,6 +7764,18 @@
    "tier": "lab",
    "title": "Introducing Claude Opus 5 \\ Anthropic"
   },
+  "e7d0bfdd6ff48114": {
+   "first_seen": "2026-12-07",
+   "impact": 0,
+   "link": "https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs — simplifying IT management and extending hardware ...",
+   "source": "EdSurge",
+   "tier": "news",
+   "title": "Beyond the Panel: Why Your Interactive Display’s Processing Power Matters More Than You Think"
+  },
   "e7d1321579d0730d": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -7487,6 +7847,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Post-16 level 2 and 3 qualifications 2028: health and care"
+  },
+  "e9bb1a82614ca2cd": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Why reading to kids can boost their life chances"
   },
   "ea031f3ae6ab8cba": {
    "first_seen": "2026-11-19",
@@ -7992,6 +8364,18 @@
    "tier": "news",
    "title": "Learning is something to be savoured, not optimised"
   },
+  "f9bba7aaec41e5b9": {
+   "first_seen": "2026-12-07",
+   "impact": 1,
+   "link": "https://www.hepi.ac.uk/2026/12/07/sexism-microaggressions-and-not-belonging-are-common-experiences-among-women-in-undergraduate-computing-its-time-to-flip-the-script/",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 1,
+   "snippet": "This blog was kindly authored by Louise Archer OBE, Karl Mannheim Professor of Sociology of Education, UCL Institute of Education), Marifatul Amalia, Researcher, Flip the Script project, UCL Institute of Education, Simon Gallacher, Independent researcher; Director, RDAM Consulting Ltd and Julia Adamson, MBE, Chief External Affairs Officer, BCS, The Chartered Institute for IT. Sexism and harassment are widespread societal […] The post Sexism, microaggressions and ‘not belonging’ are common experiences among women in undergraduate computing: It’s time to flip the script appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "Sexism, microaggressions and ‘not belonging’ are common experiences among women in undergraduate computing: It’s time to flip the script"
+  },
   "f9f78bf750281d1a": {
    "first_seen": "2026-12-03",
    "impact": 0,
@@ -8063,6 +8447,18 @@
    "source": "Hechinger Report",
    "tier": "news",
    "title": "States step up their role picking winners among college majors and training programs"
+  },
+  "fbb3772c0450b571": {
+   "first_seen": "2026-12-07",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
+   "posted": false,
+   "published": "2026-12-07",
+   "relevance": 0,
+   "snippet": "This joint statement is made on behalf of the following countries: Albania, Australia, Canada, Estonia, Israel, Japan, Latvia, Lithuania, Marshall Islands, North Macedonia, Palau, the United Kingdom, and the United States.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Joint Statement on the Human Rights Situation in China"
   },
   "fc3e25885b2fa345": {
    "first_seen": "2026-11-19",
@@ -8234,6 +8630,6 @@
   }
  },
  "last_alert_date": "",
- "last_digest_date": "2026-12-04",
- "last_run_date": "2026-12-06"
+ "last_digest_date": "2026-12-07",
+ "last_run_date": "2026-12-07"
 }
