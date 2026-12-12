@@ -672,6 +672,18 @@
    "tier": "official",
    "title": "Correspondence: Letter to Ofqual: GCSE reform"
   },
+  "15ddb73d490d12d5": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/national-rollout-of-youth-hubs-to-help-young-people-into-work-reaches-halfway-point-with-new-opening-in-salford",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 0,
+   "snippet": "Young people in Salford are the latest to receive employment support from a local Youth Hub as the Government hits the halfway mark in its drive to put a Hub in every local area across the country.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford"
+  },
   "170f64f1dca31270": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -936,6 +948,18 @@
    "tier": "official",
    "title": "Guidance: Emergency preparedness, response and recovery"
   },
+  "1d02f38fcb53c923": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/guidance/get-information-about-pupil-giap",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "The GIAP service allows education professionals to search the National Pupil Database to retrieve pupil data.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Get Information About Pupil (GIAP)"
+  },
   "1d0c151fefed0dea": {
    "first_seen": "2026-11-24",
    "impact": 0,
@@ -1019,6 +1043,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Nottinghamshire-based DEA Aviation creates 70 jobs with government-backed export growth"
+  },
+  "1e9f980b85a3a75c": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/rise-support-for-reception-improvement",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Professional development resources for improving teaching and leadership of reception years.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: RISE support for reception improvement"
   },
   "1ed0feddf0b36da8": {
    "first_seen": "2026-12-08",
@@ -1344,6 +1380,18 @@
    "tier": "lab",
    "title": "Joint statement on transition to post-quantum cryptography \\ Anthropic"
   },
+  "27d1cb96a513b7d6": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://www.anthropic.com/news/risk-report-updates",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "source": "Anthropic",
+   "tier": "lab",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic"
+  },
   "28d5faa643327860": {
    "first_seen": "2026-12-04",
    "impact": 1,
@@ -1440,6 +1488,18 @@
    "tier": "lab",
    "title": "Walter Isaacson on curiosity and creativity in the AI age."
   },
+  "2b86152eced68653": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://ofqual.blog.gov.uk/2026/12/11/could-more-multiple-choice-questions-work-in-gcses-and-a-levels-what-our-research-found/",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 2,
+   "snippet": "Multiple choice questions are not used widely in GCSE and A Level exams in England, despite being popular in many other countries. New Ofqual research suggests questions asking a candidate to choose an answer rather than construct one of their own could be used more often – but within clear limits.",
+   "source": "Ofqual blog",
+   "tier": "official",
+   "title": "Could more multiple choice questions work in GCSEs and A Levels? What our research found"
+  },
   "2bcac20d3aec7acf": {
    "first_seen": "2026-12-07",
    "impact": 1,
@@ -1451,6 +1511,18 @@
    "source": "Hechinger Report",
    "tier": "news",
    "title": "Schools give extra time and frequent breaks to children with ADHD. More and more research casts doubt on whether accommodations work"
+  },
+  "2c8990bfa86df0e3": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://hechingerreport.org/helping-parents-read-to-children/",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Reading to children, even when they are infants, helps build language skills, teaches empathy and emotional awareness, and contributes to a stronger bond between children and their caregivers. Yet fewer parents today appear to be reading to their kids: Between 2019 and 2024 the percentage of preschoolers who were read to at least three times […] The post The district where every kindergartner gets free books appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "The district where every kindergartner gets free books"
   },
   "2cb011ff4255b246": {
    "first_seen": "2026-11-19",
@@ -1979,6 +2051,18 @@
    "source": "Ofqual",
    "tier": "official",
    "title": "Regulating science V Levels at subject level"
+  },
+  "38468ee7ec117af2": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/the-use-of-selected-response-items-in-general-qualifications",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 2,
+   "snippet": "An investigation of challenges associated with increasing use of selected-response formats, where test takers must choose an answer, in GCSE and AS/A Level assessments.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Research: The use of selected response items in general qualifications"
   },
   "388c8bb84693d79d": {
    "first_seen": "2026-12-04",
@@ -2796,6 +2880,18 @@
    "tier": "lab",
    "title": "Our new blog for science"
   },
+  "4b1263726a585fd7": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/stakeholder-perceptions-of-selected-and-constructed-response-questions-in-exams",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 2,
+   "snippet": "This study investigates how students, teachers and parents perceive selected response and constructed response question formats in high-stakes examinations in England.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Research: Stakeholder perceptions of selected and constructed response questions in exams"
+  },
   "4b3340e06db6ba1b": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -3228,6 +3324,18 @@
    "tier": "official",
    "title": "Research: Student-level equalities analysis for A Level and VTQs - 2026"
   },
+  "5460f7daf77a85c5": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.hepi.ac.uk/2026/12/11/student-visas-are-sorted-partly-by-nationality-the-home-office-wont-say-how-much/",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "This blog was kindly authored by Professor Sam Illingworth, Professor at Edinburgh Napier University and author of the Slow AI Substack and Mary Curnock Cook CBE, Trustee of HEPI who serves on the governing bodies of four higher education providers. Since August 2023, every student visa application made from outside the UK has been sorted […] The post Student visas are sorted partly by nationality. The Home Office won’t say how much appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "Student visas are sorted partly by nationality. The Home Office won’t say how much"
+  },
   "548226b44d1bc232": {
    "first_seen": "2026-12-04",
    "impact": 1,
@@ -3624,6 +3732,18 @@
    "tier": "news",
    "title": "Initial thoughts on the Milburn review"
   },
+  "5c45c78c8307c0ae": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/cr0jxy0871zyo?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Jayne Brady says the education minister \"fundamentally disputes the allegation that his actions were motivated by sectarian or political considerations\".",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "No evidence of 'sectarian motivation' in minister's conduct to civil servant, says Brady"
+  },
   "5ca4dc7b6d88cb31": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -3767,6 +3887,18 @@
    "source": "Wonkhe",
    "tier": "news",
    "title": "Two years on, has the prescription for pharmacy recruitment changed?"
+  },
+  "60bcdcbbf0ef51aa": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/planning-for-digital-disruption-that-lasts-longer-than-a-day",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Gary F. Fisher reflects on the recent Microsoft outage and argues universities should plan for disruption that may last days rather than hours",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Planning for digital disruption that lasts longer than a day"
   },
   "60cd64d25d86fbb3": {
    "first_seen": "2026-11-19",
@@ -3996,6 +4128,18 @@
    "tier": "lab",
    "title": "Richpanel helps companies automate 50% of support in 30 days"
   },
+  "68302a8d5e00319d": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/guidance/academies-revenue-funding-allocations",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Information for academies about their annual revenue funding.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Academies revenue funding allocations"
+  },
   "6844536f00c557a6": {
    "first_seen": "2026-11-30",
    "impact": 1,
@@ -4212,6 +4356,18 @@
    "tier": "official",
    "title": "Official Statistics: Malpractice in GCSE, AS and A Level: summer 2026 exam series"
   },
+  "704e653b38d7e045": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://education.ec.europa.eu/focus-topics/stem/steam-executive-panel",
+   "posted": false,
+   "published": "2026-12-09",
+   "relevance": 1,
+   "snippet": "The STEAM Executive Panel drennja Wed, 12/09/2026 - 11:20 With experts from business, education and training, and social partners, the STEAM Executive Panel provides strategic advice on STEM sectors and innovative STEAM approaches that support skills development. The STEAM Executive Panel advises the European Commission on ways to strengthen cooperation between education and training providers, businesses and other stakeholders, and helps ensure that learners develop the skills for a rapidly changing labour market. STEAM is used as an umbrella term for educational approaches that integrate STE",
+   "source": "European Commission (Education)",
+   "tier": "official",
+   "title": "The STEAM Executive Panel"
+  },
   "70759b943be9c4f0": {
    "first_seen": "2026-11-24",
    "impact": 1,
@@ -4392,6 +4548,30 @@
    "tier": "official",
    "title": "Research: Language programmes evaluation reports"
   },
+  "76728d8990e05805": {
+   "first_seen": "2026-12-12",
+   "impact": 0,
+   "link": "https://wonkhe.com/blogs/higher-education-postcard-brasenose-college-oxford",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 0,
+   "snippet": "This week’s card from Hugh Jones’ postbag comes from a semi-schismatic college",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Higher education postcard: Brasenose College, Oxford"
+  },
+  "76ce20b5faa08c64": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/ofs-earnings-measure-builds-london-a-ladder-to-gold",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Benchmarking was meant to take place out of graduate pay – Jim Dickinson argues it hasn’t, and that providers serving local students pay the price",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "OfS’ earnings measure builds London a ladder to Gold"
+  },
   "77194af284f42d13": {
    "first_seen": "2026-11-23",
    "impact": 2,
@@ -4547,6 +4727,18 @@
    "source": "HEPI",
    "tier": "news",
    "title": "The current, fragmented approach to working with the Government is leaving the higher education sector less influential than it could be"
+  },
+  "79f9e8d0d4cb8f19": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/world-class-training-hub-will-develop-next-generation-of-nuclear-talent",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 0,
+   "snippet": "Sellafield Ltd and the Nuclear Decommissioning Authority have opened The Hive, a £3 million apprentice training hub in Cumbria to develop the next generation of nuclear talent.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "World class training hub will develop next generation of nuclear talent"
   },
   "7a30e558f9fcd869": {
    "first_seen": "2026-11-25",
@@ -4884,6 +5076,18 @@
    "tier": "lab",
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
   },
+  "81cf6cf77ae73660": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://wonkhe.com/blogs/podcast-nao-collaboration",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "This week on the podcast we examine the National Audit Office’s verdict on whether government is ready for a university in England to fail",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Podcast: NAO, collaboration"
+  },
   "8267076ccba88e9a": {
    "first_seen": "2026-11-26",
    "impact": 0,
@@ -5135,6 +5339,18 @@
    "source": "Anthropic",
    "tier": "lab",
    "title": "Singapore office and government MOU | Anthropic \\ Anthropic"
+  },
+  "8746edfc9b25c25a": {
+   "first_seen": "2026-12-12",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 0,
+   "snippet": "Fraudster behind bars after Insolvency Service uncovers years of deception",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "‘Shameless liar’ who created six false identities and faked cancer jailed for more than 10 years in £2.5 million pub fraud"
   },
   "8772cceb0af86df2": {
    "first_seen": "2026-11-19",
@@ -6096,6 +6312,18 @@
    "tier": "official",
    "title": "Official Statistics: Teacher development: inspections and outcomes as at 31 August 2026"
   },
+  "9e27604f66176585": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/left-behind-towns-to-get-youth-clubs-libraries-and-access-to-green-space-in-major-reversal-of-austerity-cuts",
+   "posted": false,
+   "published": "2026-12-12",
+   "relevance": 0,
+   "snippet": "Families in towns hollowed out by austerity will have a youth club, library and green space by 2036, under the Prime Minister’s plan to restore pride in every postcode.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Left-behind towns to get youth clubs, libraries and access to green space in major reversal of austerity cuts"
+  },
   "9e5d867771cbe71d": {
    "first_seen": "2026-11-30",
    "impact": 1,
@@ -6287,6 +6515,18 @@
    "source": "Ofsted",
    "tier": "official",
    "title": "Guidance: Area SEND: framework and handbook"
+  },
+  "a0beaac744c1327e": {
+   "first_seen": "2026-12-12",
+   "impact": 3,
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 2,
+   "snippet": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Introducing GPT‑6.3 Astra"
   },
   "a0f8a59fe6b51ed8": {
    "first_seen": "2026-12-08",
@@ -6816,6 +7056,18 @@
    "tier": "news",
    "title": "Why fibbing about stolen snacks is an important part of childhood"
   },
+  "ad0ca744535ff3be": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission's recommendations.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "MHRA seeks views on software and AI medical devices improvements"
+  },
   "ad614f81e42f72e5": {
    "first_seen": "2026-11-19",
    "impact": 2,
@@ -7056,6 +7308,18 @@
    "tier": "official",
    "title": "Reducing the spread of illness this winter: Seven steps to healthier schools and higher school attendance"
   },
+  "b2600f88b8e8d004": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.gov.uk/guidance/emergency-school-improvement-fund-non-capital",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Limited funding to support schools facing an imminent and unacceptable reduction in school standards, including in leadership, governance, safeguarding, HR and finance.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Emergency school improvement fund (non-capital)"
+  },
   "b2a10def7eb85553": {
    "first_seen": "2026-12-06",
    "impact": 1,
@@ -7139,6 +7403,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Promotional material: Resources for promoting apprenticeships and skills"
+  },
+  "b4962675d8e2f27a": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 2,
+   "snippet": "Artificial intelligence should raise the bar for professional development, not replace it.",
+   "source": "EdSurge",
+   "tier": "news",
+   "title": "AI Can Explain the Framework. What Can Your PD Provider Add?"
   },
   "b527b6f0ddceafec": {
    "first_seen": "2026-11-19",
@@ -7283,6 +7559,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Minister for Scotland sets out plans to tackle poverty"
+  },
+  "ba8db5fdddd56ce3": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cq9vw4nvgm3no?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-12",
+   "relevance": 1,
+   "snippet": "The university would not have been able to pay staff next month without the additional funding.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Bangor University faced going bust without £9m bailout"
   },
   "bad6ee94c35695d3": {
    "first_seen": "2026-11-19",
@@ -8724,6 +9012,18 @@
    "tier": "news",
    "title": "Your student survey feedback system doesn’t have to be flawless to function"
   },
+  "dd771960aa9cfc89": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 0,
+   "snippet": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "source": "Google DeepMind",
+   "tier": "lab",
+   "title": "Easing power grid congestion"
+  },
   "dd8cce0b1fd2e7b9": {
    "first_seen": "2026-11-20",
    "impact": 1,
@@ -9024,6 +9324,18 @@
    "tier": "lab",
    "title": "The King’s Trust and OpenAI launch £1m partnership"
   },
+  "e39267bb3f1baf5d": {
+   "first_seen": "2026-12-12",
+   "impact": 2,
+   "link": "https://hechingerreport.org/trump-administration-turns-to-ai-to-screen-civil-rights-complaints/",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 2,
+   "snippet": "Antisemitism. Race-based bullying. Harassment because of a disability. Families who suspected their children had experienced discrimination in school because of their sex, race or disability, for decades could trust that if they filed a complaint with the U.S. Department of Education’s Office for Civil Rights, it would be reviewed by a trained, federal civil rights […] The post Trump administration turns to AI to screen civil rights complaints appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "Trump administration turns to AI to screen civil rights complaints"
+  },
   "e3a4ca3885ac8161": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -9264,6 +9576,18 @@
    "tier": "official",
    "title": "Guidance: Childminder agencies: registration and suitability"
   },
+  "e86eaa34c07054d7": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/employability-shouldnt-crowd-out-the-love-of-learning",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Eliot Wright asks whether universities have lost sight of what motivates many students to pursue higher education in the first place",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Employability shouldn’t crowd out the love of learning"
+  },
   "e879c6fc35d4933f": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -9275,6 +9599,18 @@
    "source": "Google DeepMind",
    "tier": "lab",
    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease"
+  },
+  "e8e7441ac397b526": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacturers.",
+   "source": "Anthropic",
+   "tier": "lab",
+   "title": "Previewing the Model Hardware Standard \\ Anthropic"
   },
   "e95e6cd82c7c397b": {
    "first_seen": "2026-11-25",
@@ -9311,6 +9647,18 @@
    "source": "BBC Education",
    "tier": "news",
    "title": "Why reading to kids can boost their life chances"
+  },
+  "e9e709dd7903baff": {
+   "first_seen": "2026-12-12",
+   "impact": 1,
+   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "posted": false,
+   "published": "2026-12-11",
+   "relevance": 1,
+   "snippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
   },
   "ea031f3ae6ab8cba": {
    "first_seen": "2026-11-19",
@@ -10155,5 +10503,5 @@
  },
  "last_alert_date": "",
  "last_digest_date": "2026-12-10",
- "last_run_date": "2026-12-10"
+ "last_run_date": "2026-12-12"
 }
