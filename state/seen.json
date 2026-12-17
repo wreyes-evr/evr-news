@@ -240,6 +240,18 @@
    "tier": "official",
    "title": "Guidance: Find, join or create a network for school business professionals"
   },
+  "057414f2b5dcbfa7": {
+   "first_seen": "2026-12-17",
+   "impact": 2,
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "posted": false,
+   "published": "2026-12-16",
+   "relevance": 2,
+   "snippet": "",
+   "source": "Google DeepMind",
+   "tier": "lab",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
   "0595043e11b594a3": {
    "first_seen": "2026-12-09",
    "impact": 2,
@@ -516,6 +528,18 @@
    "tier": "lab",
    "title": "Funding better evaluations of AI’s impact on wellbeing \\ Anthropic"
   },
+  "0c6767dd72255e31": {
+   "first_seen": "2026-12-17",
+   "impact": 2,
+   "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+   "posted": true,
+   "published": "2026-12-16",
+   "relevance": 3,
+   "snippet": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
+   "source": "EdSurge",
+   "tier": "news",
+   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search"
+  },
   "0c9e20440a37de7c": {
    "first_seen": "2026-11-23",
    "impact": 1,
@@ -527,6 +551,30 @@
    "source": "EdSurge",
    "tier": "news",
    "title": "If Representation Matters, Then Authenticity Does Too"
+  },
+  "0ca2da74204fdf2e": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 3,
+   "snippet": "Assignments that stretch student thinking must change at the pace of technology.",
+   "source": "EdSurge",
+   "tier": "news",
+   "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else"
+  },
+  "0cacae8e05e9a040": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/speeches/russia-continues-to-kill-ukrainian-civilians-and-distort-the-reality-of-its-aggression-uk-statement-to-the-osce",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "In his final statement on Russia's war against Ukraine, Ambassador Neil Holland reflects on the parallels since his first meeting in May 2023, including the UK's unwavering support for Ukraine.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE"
   },
   "0d43b824be6de2e3": {
    "first_seen": "2026-12-05",
@@ -784,13 +832,25 @@
    "first_seen": "2026-12-16",
    "impact": 1,
    "link": "https://wonkhe.com/blogs/secure-assessment-protects-degrees-inclusive-assessment-protects-students",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-16",
    "relevance": 3,
    "snippet": "Secure assessment doesn’t have to mean a return to the exam hall. Viktoria Mileva sets out practical ways to make secure assessment inclusive, meaningful, and workable at scale",
    "source": "Wonkhe",
    "tier": "news",
    "title": "Secure assessment protects degrees – inclusive assessment protects students"
+  },
+  "1599e4f8795f1128": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/guidance/school-resource-management-training-and-support",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Sources of training and development for school business professionals (SBPs) in schools and trusts.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "School business professionals: training and development"
   },
   "15ddb73d490d12d5": {
    "first_seen": "2026-12-12",
@@ -912,6 +972,18 @@
    "tier": "official",
    "title": "New 1,700-place Leicestershire prison moves a step closer"
   },
+  "1806adeba9f00b9d": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.bbc.co.uk/news/videos/c35y1nn47n7wo?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "The club was created to help men learn how do to their daughters hair.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Dads learn how to do their daughters' hair"
+  },
   "186bb3533e054f8c": {
    "first_seen": "2026-11-19",
    "impact": 3,
@@ -923,6 +995,18 @@
    "source": "Wonkhe",
    "tier": "news",
    "title": "OfS and Advance HE assess the state of the sector for AI in education"
+  },
+  "194fc00ab47c98a6": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/delivering-schools-to-support-housing-growth",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Non-statutory guidance for local authorities planning for education to support housing growth and seeking associated developer contributions.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Delivering schools to support housing growth"
   },
   "1967c38b4f9decd1": {
    "first_seen": "2026-12-03",
@@ -1200,6 +1284,18 @@
    "tier": "official",
    "title": "Nottinghamshire-based DEA Aviation creates 70 jobs with government-backed export growth"
   },
+  "1e4cb784edb2f29b": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.bbc.co.uk/news/articles/cw2030z0d75po?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "The Dad Do Club was created to help men learn how do to their daughters hair.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "The dads trading school-run hair nightmares for lessons in plaits"
+  },
   "1e9f980b85a3a75c": {
    "first_seen": "2026-12-12",
    "impact": 1,
@@ -1307,6 +1403,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Five non-executive members appointed to the Local Audit Office"
+  },
+  "20481f8efe89cae7": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/the-future-may-be-uncertain-but-mental-health-governance-shouldnt-be",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Fiona Walsh McDonnell draws out lessons for governors from new mental health strategy guidance",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "The future may be uncertain, but mental health governance shouldn’t be"
   },
   "2122535da27e50df": {
    "first_seen": "2026-11-24",
@@ -1872,6 +1980,18 @@
    "tier": "news",
    "title": "Compliance is the least disabled students are owed"
   },
+  "2d8eca900fcdd2ba": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Prime Minister Andy Burnham's statement to the House of Commons.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "PM statement to the House of Commons: 17 December 2026"
+  },
   "2da50ea95ab8cf05": {
    "first_seen": "2026-11-30",
    "impact": 1,
@@ -1955,6 +2075,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Local Police Commands created to tackle everyday crime"
+  },
+  "2ee5b77e099423a3": {
+   "first_seen": "2026-12-17",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "posted": true,
+   "published": "2026-12-17",
+   "relevance": 2,
+   "snippet": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'"
   },
   "2ee71521515f499b": {
    "first_seen": "2026-11-19",
@@ -2100,6 +2232,18 @@
    "tier": "lab",
    "title": "Focus areas for The Anthropic Institute \\ Anthropic"
   },
+  "32061407273d342b": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/dsit-senior-officials-business-expenses-and-hospitality-july-to-september-2026",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Data on senior officials’ (SCS2+) business expenses, hospitality, and meetings with external individuals and organisations.",
+   "source": "DSIT",
+   "tier": "official",
+   "title": "Transparency data: DSIT: senior officials’ business expenses and hospitality: July to September 2026"
+  },
   "3234257a61f6ade9": {
    "first_seen": "2026-12-16",
    "impact": 1,
@@ -2111,6 +2255,18 @@
    "source": "OpenAI",
    "tier": "lab",
    "title": "The judgement bubble"
+  },
+  "325e6cb30c2fc10c": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/the-two-year-degree-debate-forgets-students-are-on-a-bus-to-work",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Students are working longer, travelling further and sleeping less, yet still turning up – Jim Dickinson asks what advocates of two-year degrees think would give",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "The two-year degree debate forgets students are on a bus to work"
   },
   "328ed25c9649db10": {
    "first_seen": "2026-11-19",
@@ -2412,6 +2568,18 @@
    "tier": "official",
    "title": "National school breakfast club programme"
   },
+  "397f1fada2c7cc90": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/young-people-urged-to-get-free-menb-jab-as-deadline-extended",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Ministers have agreed the extension in England to give eligible young people more time to get vaccinated over the holidays and when they return to university",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Young people urged to get free MenB jab as deadline extended"
+  },
   "39ad96af4096f252": {
    "first_seen": "2026-12-03",
    "impact": 1,
@@ -2435,6 +2603,18 @@
    "source": "Google AI",
    "tier": "lab",
    "title": "A more tailored Google Search that’s uniquely yours"
+  },
+  "39fcf71b7aba8ec0": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://www.hepi.ac.uk/2026/12/17/the-system-may-feel-broken-but-we-are-not-powerless/",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "This blog was kindly authored by Susie Hills, Education & Research Consulting Senior Director at Huron. Anyone who works in UK higher education has spent this autumn reading headlines that feel darkly familiar. In April 2020, sector forecasts talked of a £2.5bn black hole. But those worst fears were not realised: Covid ended, international students […] The post The system may feel broken but we are not powerless appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "The system may feel broken but we are not powerless"
   },
   "3a2f94832aecd873": {
    "first_seen": "2026-12-03",
@@ -2495,6 +2675,18 @@
    "source": "Anthropic",
    "tier": "lab",
    "title": "Claude for Life Sciences \\ Anthropic"
+  },
+  "3bf7f4bcfffbb288": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "PerfectTed is making AI everyone’s advantage"
   },
   "3c13d0c5d06b2b44": {
    "first_seen": "2026-12-05",
@@ -2603,6 +2795,18 @@
    "source": "Stanford SCALE",
    "tier": "research",
    "title": "TutorCaseBench: A Case-Grounded Benchmark For Evaluating LLM Tutors In Supporting Students With Challenging Behaviors | SCALE Initiative"
+  },
+  "3dd50c64abc4c712": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/eyfsp-return-technical-specification",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Specification for software suppliers and local authorities preparing for the early years foundation stage profile (EYFSP) 2027 data return.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: EYFSP return: technical specification"
   },
   "3e099beea289b1df": {
    "first_seen": "2026-12-07",
@@ -3108,6 +3312,18 @@
    "tier": "news",
    "title": "Pupils to have lessons in alternative school after building safety issues"
   },
+  "4880aea379399cbd": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "A teacher in Ohio said she made $3,000 in payments that her loan servicer now can’t find. A mental health advocate in Michigan said five student loan payments she made were never registered and she’s been waiting 18 months for a promised refund. A Massachusetts teacher said $5,000 was taken out of his bank account […] The post The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse appeared first on The Hechinger Report .",
+   "source": "Hechinger Report",
+   "tier": "news",
+   "title": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse"
+  },
   "49429c940215f165": {
    "first_seen": "2026-11-20",
    "impact": 1,
@@ -3468,6 +3684,18 @@
    "tier": "official",
    "title": "Study chemistry and chemical sciences"
   },
+  "4ef8e716dfe01d9f": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/what-if-wales-stopped-paying-its-students-to-leave",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Wales funds its students to study in England while its own universities shrink – Jim Dickinson argues that ending portability may be the only thing that saves Welsh higher education",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "What if Wales stopped paying its students to leave?"
+  },
   "4f03cbdf1834a781": {
    "first_seen": "2026-11-25",
    "impact": 1,
@@ -3623,6 +3851,18 @@
    "source": "Wonkhe",
    "tier": "news",
    "title": "UCAS End of Cycle sector level data, 2026"
+  },
+  "52d3cfc1fd6ca5cb": {
+   "first_seen": "2026-12-17",
+   "impact": 3,
+   "link": "https://www.gov.uk/government/publications/pisa-2025-national-reports-for-england",
+   "posted": true,
+   "published": "2026-12-17",
+   "relevance": 2,
+   "snippet": "England’s PISA 2025 results, with an international comparison of the mathematics, reading and science performance of 15-year-old pupils.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Research: PISA 2025: national reports for England"
   },
   "5301945a0b54f0e1": {
    "first_seen": "2026-11-19",
@@ -4307,6 +4547,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Correspondence: Revised notice to improve: TEC Partnership"
+  },
+  "60c9d2a949a5e7be": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/awarding-support-to-disabled-students-is-the-easy-part-but-delivering-is-where-it-falls-down",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Disabled students face extra hurdles before they even reach campus, and once they get there agreed adjustments often fail to happen. Sam Wood hopes the OfS statement of expectations will close the gap",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Awarding support to disabled students is the easy part but delivering is where it falls down"
   },
   "60cd64d25d86fbb3": {
    "first_seen": "2026-11-19",
@@ -5088,6 +5340,18 @@
    "tier": "news",
    "title": "Scotland is leading the way on values-based AI principles"
   },
+  "74c236cd979dc5f7": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.hepi.ac.uk/2026/12/17/hepis-last-debate-paper-of-the-year-brings-together-a-series-of-book-reviews/",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Ahead of any final dashes to the shops, HEPI has released its last Debate Paper of the year, Finding Le Mot Juste: What were people reading about higher education in 2026? The collection brings together a series of book reviews, written by Nick Hillman OBE and four senior colleagues from across the education sector. There […] The post HEPI’s last Debate Paper of the year brings together a series of book reviews appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "HEPI’s last Debate Paper of the year brings together a series of book reviews"
+  },
   "756019390af2caae": {
    "first_seen": "2026-12-09",
    "impact": 1,
@@ -5435,6 +5699,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Statement to the 31st Session of the Conference of the States Parties of the OPCW"
+  },
+  "7bd167adc1cdf59d": {
+   "first_seen": "2026-12-17",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/ofquals-action-plan-for-the-prevention-of-qualification-fraud",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 2,
+   "snippet": "Ofqual sets out strengthened measures to find and tackle qualification fraud, aiming to stop people gaining certificates without doing the work to demonstrate their skills and knowledge.",
+   "source": "Ofqual",
+   "tier": "official",
+   "title": "Policy paper: Ofqual’s action plan for the prevention of qualification fraud"
   },
   "7bf003581bbca721": {
    "first_seen": "2026-11-19",
@@ -6359,6 +6635,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Guidance: High needs funding arrangements: 2027 to 2028"
+  },
+  "906babd816ce6048": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Millions of passengers across Britain will benefit from cheaper journeys from next year as the Prime Minister unveils major reforms to public transport in his 10-year plan for Britain today.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "PM’s 10-year plan for Britain: end to rip-off rail fares and free bus travel for 16 and 17-year olds: 17 December 2026"
   },
   "909b75797cd1319b": {
    "first_seen": "2026-11-19",
@@ -8268,6 +8556,18 @@
    "tier": "news",
    "title": "AI Can Explain the Framework. What Can Your PD Provider Add?"
   },
+  "b51eb74b783504d6": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/recruitment-resources-for-initial-teacher-training-providers",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Resources for accredited initial teacher training (ITT) providers running recruitment events to help engage prospective trainees.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Promotional material: Recruitment resources for initial teacher training providers"
+  },
   "b527b6f0ddceafec": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -8303,6 +8603,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Policy paper: 5-year education cooperation framework between the UK and China"
+  },
+  "b6a4fe4e459808ac": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/how-to-complete-the-authority-proforma-tool-apt--2",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Information to help local authorities complete and submit their APT for 2027 to 2028.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: How to complete the authority proforma tool (APT)"
   },
   "b73105fe4ec5f060": {
    "first_seen": "2026-11-19",
@@ -8747,6 +9059,18 @@
    "source": "Google AI",
    "tier": "lab",
    "title": "How agents are reshaping software engineering"
+  },
+  "bfe45024f4bfda26": {
+   "first_seen": "2026-12-17",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/news/prime-minister-launches-hope-for-britain-a-ten-year-plan-to-put-people-and-places-back-in-control",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "The Prime Minister has today set out his Plan for Britain - Hope for Britain: a ten-year plan to put people and places back in control. It will take the country into an entirely new direction, breaking with the failures of t…",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control"
   },
   "c014c0f63f9a3a79": {
    "first_seen": "2026-11-24",
@@ -9564,6 +9888,18 @@
    "tier": "official",
    "title": "Ofqual fines Pearson £420,000 over a 14-year failure of automated moderation quality check"
   },
+  "d40ca9118d55c644": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/transfer-of-advanced-learner-loans-to-lifelong-learning-entitlement-approved-qualifications",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Lists the qualifications that have been approved to be funded by the lifelong learning entitlement (LLE).",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Transparency data: Transfer of advanced learner loans to lifelong learning entitlement: approved qualifications"
+  },
   "d480b656407f0d1a": {
    "first_seen": "2026-12-04",
    "impact": 1,
@@ -9575,6 +9911,18 @@
    "source": "EdSurge",
    "tier": "news",
    "title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It"
+  },
+  "d48186f7c877ba8e": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/cost-of-providing-additional-school-places-2022-to-2025",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Summary information on the cost of new development, rebuild and extension projects for schools.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Transparency data: Cost of providing additional school places: 2022 to 2025"
   },
   "d503962ce1fa2e7b": {
    "first_seen": "2026-12-03",
@@ -10151,6 +10499,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "New curriculum will make school unmissable"
+  },
+  "e05cf750f0f7cc36": {
+   "first_seen": "2026-12-17",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "New package brings together the UK's world-class strengths in life sciences and AI to help speed up drug discovery",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery"
   },
   "e07d547de425abcc": {
    "first_seen": "2026-12-16",
@@ -11160,6 +11520,18 @@
    "tier": "lab",
    "title": "The demand for frontier intelligence"
   },
+  "f2f93e2c46b44182": {
+   "first_seen": "2026-12-17",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/two-trustees-extended-to-the-national-heritage-memorial-fund-and-the-national-lottery-heritage-fund",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "The Prime Minister has extended the terms of Anna Eavis and Roisha Hughes CBE as Trustees of the National Memorial Heritage Fund and The National Lottery Heritage Fund",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Two Trustees extended to the National Heritage Memorial Fund and The National Lottery Heritage Fund"
+  },
   "f30fabe4e9a8f586": {
    "first_seen": "2026-11-20",
    "impact": 0,
@@ -11738,6 +12110,6 @@
   }
  },
  "last_alert_date": "",
- "last_digest_date": "2026-12-16",
- "last_run_date": "2026-12-16"
+ "last_digest_date": "2026-12-17",
+ "last_run_date": "2026-12-17"
 }
