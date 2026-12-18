@@ -48,6 +48,18 @@
    "tier": "official",
    "title": "Transparency data: MenB vaccination programme: eligible residential further education settings"
   },
+  "01878912d603311e": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/rural-primary-schools-designation",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "A list that confirms whether a school is rural under the Designation of Rural Primary Schools (England) Order 2026.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Transparency data: Rural primary schools designation"
+  },
   "018e26780b6e12e9": {
    "first_seen": "2026-12-08",
    "impact": 1,
@@ -244,7 +256,7 @@
    "first_seen": "2026-12-17",
    "impact": 2,
    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-16",
    "relevance": 2,
    "snippet": "",
@@ -1452,6 +1464,18 @@
    "tier": "official",
    "title": "UK sanctions Russian spies behind cyber-attack on Britain"
   },
+  "224080d5625f3e12": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "EmbeddingGemma for Biomedicine",
+   "source": "Google AI",
+   "tier": "lab",
+   "title": "Introducing EmbeddingGemma for Biomedicine"
+  },
   "229669d7480af47a": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -1636,7 +1660,7 @@
    "first_seen": "2026-12-16",
    "impact": 2,
    "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-   "posted": false,
+   "posted": true,
    "published": "2026-12-16",
    "relevance": 2,
    "snippet": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
@@ -2052,6 +2076,18 @@
    "tier": "news",
    "title": "Why is England's curriculum changing?"
   },
+  "2ec754520d622911": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/pupil-attendance-in-schools--102",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Data on the levels of attendance and overall, authorised and unauthorised absence in state-funded primary, secondary and special schools.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Official Statistics: Pupil attendance in schools"
+  },
   "2ec9060bd9533f2e": {
    "first_seen": "2026-12-10",
    "impact": 1,
@@ -2363,6 +2399,18 @@
    "source": "BBC Education",
    "tier": "news",
    "title": "Zero teachers applying for some physics, chemistry and IT jobs in Wales"
+  },
+  "349cb54798dadbef": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/further-education-initial-teacher-education",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 1,
+   "snippet": "Information for providers of initial teacher education (ITE) for the further education (FE) sector.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Further education: initial teacher education"
   },
   "3521246c5058f288": {
    "first_seen": "2026-11-25",
@@ -3540,6 +3588,18 @@
    "tier": "official",
    "title": "Corporate report: Big Listen action monitoring reports"
   },
+  "4ca8fb0ed1937769": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://wonkhe.com/blogs/25-toast-droppers-in-student-uni-contracts",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "Drafting notes, borrowed Australian law and a ban on kettles – Jim Dickinson rounds up 25 of the oddest things he found in university policy estates",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "25 toast droppers in student-uni contracts"
+  },
   "4d86e08c13f0e4f2": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -3684,6 +3744,18 @@
    "tier": "official",
    "title": "Study chemistry and chemical sciences"
   },
+  "4ef64ca9c95e92e3": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://wonkhe.com/blogs/higher-education-postcard-migration",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "This week’s card from Hugh Jones’ postbag was sent from overseas",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Higher education postcard: migration"
+  },
   "4ef8e716dfe01d9f": {
    "first_seen": "2026-12-17",
    "impact": 1,
@@ -3732,6 +3804,18 @@
    "tier": "official",
    "title": "How should schools prepare for snow, storms and flooding, and will they close?"
   },
+  "4fdc02c5799fcdc1": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Guidance for local authorities that will receive funding to deliver the holiday activities and food programme.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Holiday activities and food programme"
+  },
   "4ff940972848c631": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -3743,6 +3827,18 @@
    "source": "Ofsted",
    "tier": "official",
    "title": "Official Statistics: Ownership of children’s social care providers in England 2026"
+  },
+  "5004236b2894c2ae": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "source": "Google AI",
+   "tier": "lab",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
   },
   "50407a7621213693": {
    "first_seen": "2026-12-08",
@@ -3851,6 +3947,18 @@
    "source": "Wonkhe",
    "tier": "news",
    "title": "UCAS End of Cycle sector level data, 2026"
+  },
+  "52bd70c370ad1368": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/approved-technical-and-higher-technical-qualifications",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "The higher technical qualifications and technical occupation qualifications that meet Department for Education (DfE) approval criteria.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Approved technical and higher technical qualifications"
   },
   "52d3cfc1fd6ca5cb": {
    "first_seen": "2026-12-17",
@@ -4284,6 +4392,18 @@
    "tier": "lab",
    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI"
   },
+  "5b4199d2b27f53bb": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/children-missing-education-autumn-term-202627",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Information on the number and characteristics of children missing education (CME) in England.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Official Statistics: Children missing education: Autumn term 2026/27"
+  },
   "5b791b69acb654e6": {
    "first_seen": "2026-12-08",
    "impact": 3,
@@ -4428,6 +4548,18 @@
    "tier": "news",
    "title": "Friends were wary of me holidaying with my ex's former wife and kids - but our blended family works"
   },
+  "5dda3d421c25ce41": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/dao-1026-accounts-directions-2026-27",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "‘Dear Accounting Officer’ letters provide advice on accountability, regularity, propriety, value for money and annual accounting exercises.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "DAO 10/26 Accounts Directions 2026-27"
+  },
   "5e0ba3ab1716d715": {
    "first_seen": "2026-12-03",
    "impact": 1,
@@ -4451,6 +4583,18 @@
    "source": "HEPI",
    "tier": "news",
    "title": "How franchised higher education can deliver fair access to higher education, whilst protecting policy, public funds and student outcomes"
+  },
+  "5ed1d7986635c2a6": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/house-of-lords-numeracy-for-life-committee-government-response",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "The government's response to recommendations in the House of Lords Numeracy for Life Committee's 'Making it Count' report.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Policy paper: House of Lords Numeracy for Life Committee: government response"
   },
   "5efdd95ed36536c8": {
    "first_seen": "2026-11-20",
@@ -4824,6 +4968,18 @@
    "tier": "official",
    "title": "Official Statistics: Non-association independent schools inspections and outcomes in England: August 2026"
   },
+  "66e13ccebddd7c04": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/early-years-stronger-practice-advisers-s31-local-authority-grant",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "Funding for local authorities to promote and support referrals of early years settings to get support from stronger practice advisers.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Early years stronger practice advisers: S31 local authority grant"
+  },
   "66ed14c6418f09b7": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -4847,6 +5003,18 @@
    "source": "Hechinger Report",
    "tier": "news",
    "title": "With free-tuition promises, some colleges try to untangle confusion over what they cost"
+  },
+  "67cc21e0a36983c1": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/14-to-19-technical-and-applied-qualifications-technical-guidance",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "Guidance for awarding organisations submitting technical and applied qualifications for school and college performance tables.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: 14 to 19 technical and applied qualifications: technical guidance"
   },
   "680b35173b971311": {
    "first_seen": "2026-11-24",
@@ -5244,6 +5412,18 @@
    "tier": "official",
    "title": "Transparency data: DfE external data shares"
   },
+  "7379159793efdd5e": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://openai.com/index/global-post-election-report",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "source": "OpenAI",
+   "tier": "lab",
+   "title": "Global post-election report"
+  },
   "738a50bc03162734": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -5592,6 +5772,18 @@
    "tier": "news",
    "title": "The current, fragmented approach to working with the Government is leaving the higher education sector less influential than it could be"
   },
+  "79e2ebe17d03a09e": {
+   "first_seen": "2026-12-18",
+   "impact": 3,
+   "link": "https://www.gov.uk/government/news/reclaiming-childhood-young-people-at-heart-of-governments-plan-for-britain",
+   "posted": true,
+   "published": "2026-12-17",
+   "relevance": 2,
+   "snippet": "The Prime Minister has kickstarted his 10-year Plan for Britain, with a fundamental shift in support for young people.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain"
+  },
   "79f9e8d0d4cb8f19": {
    "first_seen": "2026-12-12",
    "impact": 1,
@@ -5603,6 +5795,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "World class training hub will develop next generation of nuclear talent"
+  },
+  "7a16f4a996ae9d31": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/over-80-billion-for-councils-to-deliver-vital-services",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Funding set out for councils in England, letting them deliver vital services like filling potholes and cleaning streets.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Over £80 billion for councils to deliver vital services"
   },
   "7a30e558f9fcd869": {
    "first_seen": "2026-11-25",
@@ -6732,6 +6936,18 @@
    "tier": "official",
    "title": "Transparency data: DfE monthly workforce management information: 2026 to 2027"
   },
+  "91656247a437261a": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/case-studies/designing-sea-bass-fishing-policy-with-lived-experience-and-participation",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "A nationwide conversation with more than 1,400 fishers, anglers, scientists and enforcement officers directly shaped the Bass Fisheries Management Plan.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Fishers and anglers help shape a new plan to protect sea bass"
+  },
   "91a8536033d40be1": {
    "first_seen": "2026-11-29",
    "impact": 1,
@@ -6984,6 +7200,18 @@
    "tier": "official",
    "title": "Official Statistics: Access arrangements for GCSE, AS and A Level: 2026 to 2027 academic year"
   },
+  "95d9e66c8b1f76b8": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/guidance/prepare-for-the-fe-data-collection-dry-run-2026-to-2027",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "How further education (FE) colleges can meet DfE requirements to submit granular spend data during the 2026 to 2027 dry run collection.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Submit financial data for FE colleges – dry run 2026 to 2027"
+  },
   "971a8c808755c421": {
    "first_seen": "2026-11-19",
    "impact": 2,
@@ -7223,6 +7451,18 @@
    "source": "Ofqual",
    "tier": "official",
    "title": "Official Statistics: Provisional November 2026 exam entries: GCSE English language and mathematics"
+  },
+  "9baea4fff2cdd4b4": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/statistics/announcements/elective-home-education-autumn-term-202627",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Information on the number and characteristics of children in elective home education (EHE) in England.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Official Statistics: Elective home education: Autumn term 2026/27"
   },
   "9c0d52caf2087dee": {
    "first_seen": "2026-11-26",
@@ -7560,6 +7800,18 @@
    "tier": "lab",
    "title": "Introducing GPT‑6.3 Astra"
   },
+  "a0e281b4dfdfff50": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://wonkhe.com/blogs/its-the-higher-education-christmas-movie-and-tv-guide-3",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "From burning halls of residence to a robot beaver, Jim Dickinson picks out the year’s films and TV about students and universities to watch over the break",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "It’s the higher education Christmas movie and TV guide 2026"
+  },
   "a0f8a59fe6b51ed8": {
    "first_seen": "2026-12-08",
    "impact": 1,
@@ -7584,6 +7836,18 @@
    "tier": "official",
    "title": "Notice: Undertaking and notices of monetary penalty and costs recovery: AQA"
   },
+  "a146c976b703b252": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/publications/school-uniform",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "How schools should develop their uniform policy and procure uniform supplies.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: School uniforms: guidance for schools"
+  },
   "a1e6b5ceb5b5eaed": {
    "first_seen": "2026-12-08",
    "impact": 0,
@@ -7595,6 +7859,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Reaffirming OSCE commitments to counter antisemitism: joint statement to the OSCE Ministerial Council 2026"
+  },
+  "a225b69066cfc7d8": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.hepi.ac.uk/2026/12/18/what-are-we-actually-trying-to-sustain-student-recruitment-regional-capacity-and-the-talent-knowledge-cycle/",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 1,
+   "snippet": "This blog was kindly authored by Professor Faten Ghosn and Professor Silke Paulmann, both of the University of Essex. Education Secretary Lucy Powell told MPs that vice-chancellors should take some responsibility for the job losses at their universities. We agree. University leaders and governing bodies should answer for the recruitment forecasts they approved and the spending […] The post What are we actually trying to sustain? Student recruitment, regional capacity and the talent-knowledge cycle appeared first on HEPI .",
+   "source": "HEPI",
+   "tier": "news",
+   "title": "What are we actually trying to sustain? Student recruitment, regional capacity and the talent-knowledge cycle"
   },
   "a22a6ca92e5c69fd": {
    "first_seen": "2026-11-19",
@@ -8075,6 +8351,18 @@
    "source": "Ofsted",
    "tier": "official",
    "title": "Guidance: Early years and childcare: Ofsted's enforcement policy"
+  },
+  "ac20964ce41f769f": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/statistics/announcements/stability-measures-for-children-looked-after-in-england-2026",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Statistics on the stability of Children Looked After (CLA) in their placement and in their professional support, for CLA on 31 March 2026.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Official Statistics: Stability measures for children looked after in England: 2026"
   },
   "ac719b2922ab6e96": {
    "first_seen": "2026-11-19",
@@ -8892,6 +9180,18 @@
    "tier": "lab",
    "title": "Search Live adds new visual responses for your voice conversations."
   },
+  "bc96347f31d9c4e9": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/statistics/announcements/national-achievement-rate-tables",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "National achievement rates tables for apprenticeship and further education provision.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Official Statistics: National Achievement Rate Tables"
+  },
   "bcf246fc604e2db6": {
    "first_seen": "2026-11-26",
    "impact": 1,
@@ -8903,6 +9203,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Statutory guidance: Children Act 1989: care planning, placement and case review"
+  },
+  "bdc76b1222afb587": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.gov.uk/government/case-studies/embedding-co-design-and-participation-in-early-years-services",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 1,
+   "snippet": "Parents and carers in 6 areas helped design a toolkit, now rolled out to more than 150 local authorities, to involve families in early years services.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "Embedding co-design and participation in early years services"
   },
   "bdd8ad4bb030d8c0": {
    "first_seen": "2026-12-05",
@@ -9252,6 +9564,18 @@
    "tier": "official",
    "title": "First-ever Lifelong Guardianship Ceremonies for care leavers"
   },
+  "c4b0537d737b2e35": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Scrolling collage of various artistic works",
+   "source": "Google AI",
+   "tier": "lab",
+   "title": "What artists taught us about creative tools in 2026"
+  },
   "c56dd2fc0a564944": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -9407,6 +9731,18 @@
    "source": "DfE",
    "tier": "official",
    "title": "Resources to support data protection in schools"
+  },
+  "ca146e16f26931ba": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/publications/holiday-activities-and-food-programme-grant-allocations",
+   "posted": false,
+   "published": "2026-12-17",
+   "relevance": 0,
+   "snippet": "Local authority allocations for the holiday activities and food programme, and local authority support for school-age childcare.",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Guidance: Holiday activities and food programme: grant allocations"
   },
   "ca20af64d3d14611": {
    "first_seen": "2026-11-30",
@@ -9828,6 +10164,18 @@
    "tier": "official",
    "title": "Supporting SEND reform: developing the Experts at Hand offer"
   },
+  "d276de783e3fd389": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 1,
+   "snippet": "The EA said there had been a massive rise in the amount of money spent on SEN support in recent years.",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "'SEN provision should be based on children's needs, not budgets'"
+  },
   "d293668c7ffce833": {
    "first_seen": "2026-11-20",
    "impact": 1,
@@ -10104,6 +10452,18 @@
    "tier": "news",
    "title": "DUP accused of 'anti-Irish bigotry' as education bill blocked"
   },
+  "d7dd350cc4af072e": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "Contractors and building surveyors accused of manipulating more than 1,100 tenders for construction work with schools, hospitals and housing projects among those impacted.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "CMA provisionally finds 13 businesses involved in illegal construction cartel"
+  },
   "d807d7ce002bd518": {
    "first_seen": "2026-11-19",
    "impact": 0,
@@ -10367,6 +10727,18 @@
    "source": "BBC Education",
    "tier": "news",
    "title": "Employment scheme cuts would abandon a generation of young people, provider warns"
+  },
+  "dbbabade568c01f1": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.gov.uk/government/news/sia-compliance-and-enforcement-quarterly-report",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 0,
+   "snippet": "An overview of the SIA’s regulatory activity.",
+   "source": "GOV.UK (AI in education)",
+   "tier": "official",
+   "title": "SIA compliance and enforcement quarterly report"
   },
   "dbc34b4ee2a4f6f3": {
    "first_seen": "2026-11-20",
@@ -10728,6 +11100,18 @@
    "tier": "official",
    "title": "The UK Accelerator welcomes nine innovators to the NATO DIANA 2027 Accelerator Programme"
   },
+  "e2ef6912a0fd33c9": {
+   "first_seen": "2026-12-18",
+   "impact": 2,
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "posted": true,
+   "published": "2026-12-18",
+   "relevance": 2,
+   "snippet": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+   "source": "BBC Education",
+   "tier": "news",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines"
+  },
   "e336e7190cef4366": {
    "first_seen": "2026-11-24",
    "impact": 0,
@@ -10776,6 +11160,18 @@
    "tier": "news",
    "title": "Trump administration turns to AI to screen civil rights complaints"
   },
+  "e396e32242913ca6": {
+   "first_seen": "2026-12-18",
+   "impact": 0,
+   "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 1,
+   "snippet": "",
+   "source": "EdSurge",
+   "tier": "news",
+   "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions"
+  },
   "e3a4ca3885ac8161": {
    "first_seen": "2026-11-19",
    "impact": 1,
@@ -10823,6 +11219,18 @@
    "source": "EdSurge",
    "tier": "news",
    "title": "For Special Education Teachers, “Everydayness Is the Enemy”"
+  },
+  "e525bcf6e2131e6d": {
+   "first_seen": "2026-12-18",
+   "impact": 1,
+   "link": "https://wonkhe.com/blogs/too-many-graduates-or-too-few-graduate-jobs",
+   "posted": false,
+   "published": "2026-12-18",
+   "relevance": 1,
+   "snippet": "Peter Scott argues that the growing consensus that the UK has too many graduates ignores the other side of the coin – an economy that isn’t creating enough graduate jobs",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "Too many graduates, or too few graduate jobs"
   },
   "e564f4a693e4f545": {
    "first_seen": "2026-11-27",
@@ -11087,6 +11495,18 @@
    "source": "GOV.UK (AI in education)",
    "tier": "official",
    "title": "Prime Minister calls time on abusers hiding in plain sight"
+  },
+  "e96e502362bc5802": {
+   "first_seen": "2026-12-18",
+   "impact": 2,
+   "link": "https://www.gov.uk/government/publications/oak-national-academy-strategic-remit-and-funding",
+   "posted": true,
+   "published": "2026-12-18",
+   "relevance": 2,
+   "snippet": "The government's decisions on the remit and funding for Oak National Academy (Oak).",
+   "source": "DfE",
+   "tier": "official",
+   "title": "Policy paper: Oak National Academy: strategic remit and funding"
   },
   "e9989084faee1250": {
    "first_seen": "2026-11-19",
@@ -11964,6 +12384,18 @@
    "tier": "official",
    "title": "Updating foster care standards and guidance"
   },
+  "fe26a4397d3f631e": {
+   "first_seen": "2026-12-18",
+   "impact": 2,
+   "link": "https://wonkhe.com/blogs/there-is-a-lot-for-the-sector-to-consider-in-the-ten-year-plan",
+   "posted": true,
+   "published": "2026-12-17",
+   "relevance": 2,
+   "snippet": "Could higher education see more funding come from local authorities, and a vital role in local growth plans? Do we need an AI-enabled skills course search platform? Will there be places in halls for all young people? DK finds all kinds of things in the ten year plan.",
+   "source": "Wonkhe",
+   "tier": "news",
+   "title": "There is a lot for the sector to consider in the ten year plan"
+  },
   "fe7e83caa7cd16a0": {
    "first_seen": "2026-12-16",
    "impact": 1,
@@ -12110,6 +12542,6 @@
   }
  },
  "last_alert_date": "",
- "last_digest_date": "2026-12-17",
- "last_run_date": "2026-12-17"
+ "last_digest_date": "2026-12-18",
+ "last_run_date": "2026-12-18"
 }
